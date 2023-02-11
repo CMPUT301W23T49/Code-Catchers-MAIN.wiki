@@ -3,4 +3,4 @@
 | **Responsibilities** |  **Collaborators** |
 |:--------------------:|:------------------:|
 | Opens camera         |                    |
-| scan qr codes        |                    |
+| Scan qr codes        |                    |
