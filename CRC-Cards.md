@@ -2,5 +2,5 @@
 ### Scanner
 | **Responsibilities** |  **Collaborators** |
 |:--------------------:|:------------------:|
-| Opens camera         | open camera button |
+| Opens camera         |                    |
 | scan qr codes        |                    |
