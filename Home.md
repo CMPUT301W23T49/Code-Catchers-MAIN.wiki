@@ -56,5 +56,3 @@ _Worth: 12%_
 ```
 _Worth: 20%_
 * [ ] Due: Mon, April 3, 2023
-
-## ◉ CRC Cards
