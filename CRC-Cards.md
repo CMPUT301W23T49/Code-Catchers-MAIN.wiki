@@ -14,3 +14,11 @@
 | device/player name     |                   |
 | points                 |                   |
 | QR codes scanned       |                   |
+
+## ◉ Wallet
+### Wallet
+| **Responsibilities** | **Collaborators** |
+|:--------------------:|:-----------------:|
+| Hold QR codes        |                   |
+| Hold Monsters        |                   |
+| show points          |                   |
