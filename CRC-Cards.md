@@ -5,6 +5,11 @@
 | Opens camera         |                    |
 | Scan qr codes        |                    |
 
+### GetMetaData
+|   **Responsibilities**  | **Collaborators** |
+|:-----------------------:|:-----------------:|
+| extract photo meta data | Scanner           |
+
 ## ◉ Player Profile
 ### PlayerProfile
 |  **Responsibilities**  | **Collaborators** |
