@@ -3,14 +3,14 @@
 _Welcome to the CodeCatchers wiki!_ 
 
 ## ◉ Group Members
-|           Name            |     CCID      |
-| ------------------------- | ------------- |
-| Josie Matalski            | jmatalsk      |
-| Zhashe Zhasheken de Guia  | zhasheke      |
-| Mathew Maki               | mrmaki        |
-| Noah Eglauer              | neglauer      |
-| Kyle Karpyshyn            | kkarpysh      |
-| Noah Silva                | nmsilva       |
+|         Name          |     CCID      |
+| ----------------------| ------------- |
+| Josie Matalski        | jmatalsk      |
+| Zhasheken de Guia     | zhasheke      |
+| Mathew Maki           | mrmaki        |
+| Noah Eglauer          | neglauer      |
+| Kyle Karpyshyn        | kkarpysh      |
+| Noah Silva            | nmsilva       |
 
 ## ◉ Meeting Minutes
 * [Meeting 1: Tues Jan 31, 2023](https://github.com/CMPUT301W23T49/CodeCatchers/wiki/Meeting-1:-Tue-Jan-1)
