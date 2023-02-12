@@ -3,8 +3,9 @@ The table below displays the user stories in descending order of risk level and 
 
 Note: This product backlog is not final and will be updated as changes are made to the product throughout the project.
 
-|         User Story Code          |     User Story Description    |        Risk Level          |     Story Points     |
-| ---------------------------------| ----------------------------- | -------------------------- | ---------------------|
+|  User Story Code |     User Story Description    |        Risk Level          |     Story Points     |
+| -----------------| ----------------------------- | -------------------------- | ---------------------|
+| US 01.01.01      | As a player, I want to add new QR codes to my account. | High | 6 |
 
 
 # Issues Records and Kanban Boards
