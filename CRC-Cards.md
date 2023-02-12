@@ -20,6 +20,11 @@
 | points                 |                   |
 | QR codes scanned       |                   |
 
+### SearchPlayer
+| **Responsibilities** | **Collaborators** |
+|:--------------------:|:-----------------:|
+| find a player        | PlayerProfile     |
+
 ## ◉ Wallet
 ### Wallet
 | **Responsibilities** | **Collaborators** |
