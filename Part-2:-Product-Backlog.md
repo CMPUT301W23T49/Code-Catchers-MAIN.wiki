@@ -110,7 +110,6 @@ Note: This product backlog is not final and will be updated as changes are made 
 ## US 08.02.01
 [US 08.02.01 - Enable decline of geolocation](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/22)
 <img width="720" alt="image" src="https://user-images.githubusercontent.com/58762789/218587149-200061b7-e7b3-43d6-9be0-f8b454b06fa5.png">
-<img width="691" alt="image" src="https://user-images.githubusercontent.com/58762789/218587202-06837aab-6397-449b-9ffe-9a9e422b1e74.png">
 
 
 ## US 09.01.01
