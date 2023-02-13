@@ -85,6 +85,15 @@
 | Handles search queries            | userDB            |
 | Show list of players from search  | userDB            |
 
+### MonsterInfo
+|                  **Responsibilities**                  |  **Collaborators**  |
+|:------------------------------------------------------:|:-------------------:|
+| displays info about a monster                          |                     |
+| gets info from MonsterDB                               | monsterDB           |
+| shows who caught the monster using inventoryDB         | inventoryDB         |
+| Monster can be deleted from a player's inventory       | inventoryDB         |
+| A monster has a location which can be shown on the map | MonsterLocationIcon | 
+
 ### OtherPlayerProfile
 |               **Responsibilities**           	| **Collaborators**    |
 |:-------------------------------------------:	|:--------------------:|
