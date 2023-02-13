@@ -98,7 +98,8 @@
 |               **Responsibilities**           	| **Collaborators**    |
 |:-------------------------------------------:	|:--------------------:|
 |         Hold info about other player        	| PlayerProfile        |
-| Show other players monsters by sort feature 	|    scoresDB          |
+|         Show other players score  	        |    scoresDB          |
+|         Show other players inventory          | inventoryDB          |
 | Allow user to select other players monster    | PlayerMonsterActivity|
 
 ### PlayerMonsterActivity
