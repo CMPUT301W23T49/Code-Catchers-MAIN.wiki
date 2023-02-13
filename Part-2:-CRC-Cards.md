@@ -5,6 +5,13 @@
 | Opens camera         |                    |
 | Scan qr codes        |                    |
 
+### ScanError
+|           **Responsibilities**          | **Collaborators** |
+|:---------------------------------------:|:-----------------:|
+| on scan error displays an error message | Scanner           |
+| handles quit to main menu               |                   |
+| handles retry scan                      | Scanner           |
+
 ### ShowMonInfo
 |                                     **Responsibilities**                                    | **Collaborators** |
 |:-------------------------------------------------------------------------------------------:|:-----------------:|
