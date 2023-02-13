@@ -3,62 +3,62 @@
 |                    **Responsibilities**                    | **Collaborators** |
 |:----------------------------------------------------------:|:-----------------:|
 | Allows new users to create an account                      |                   |
-| the user can enter a user name, stored in userDB           | userDB            |
-| the user can also set their contact info, stored in userDB | userDB            |
-| continue button to move to the main menu                   | continueButton    |
+| The user can enter a user name, stored in userDB           | userDB            |
+| The user can also set their contact info, stored in userDB | userDB            |
+| Continue button to move to the main menu                   | continueButton    |
 
 ### ContinueButton
 |           **Responsibilities**           | **Collaborators** |
 |:----------------------------------------:|:-----------------:|
-| moves to the main menu activity on press | MainMenu          |
+| Moves to the main menu activity on press | MainMenu          |
 
 ## ◉ Main Menu
 ### MainMenuActivity
 |                   **Responsibilities**                  | **Collaborators** |
 |:-------------------------------------------------------:|:-----------------:|
-| displays 3 buttons, "Scan QR Code", "Social", and "Map" |                   |
-| when scan QR is pressed open the camera for scanning    | Scanner           |
-| when Social is pressed open SocialMenu                  | SocialMenu        |
-| when Map is pressed show the Map                        | MonsterMap        |
+| Displays 3 buttons, "Scan QR Code", "Social", and "Map" |                   |
+| When scan QR is pressed open the camera for scanning    | Scanner           |
+| When Social is pressed open SocialMenu                  | SocialMenu        |
+| When Map is pressed show the Map                        | MonsterMap        |
 
 ## ◉ Scan QR Codes
 ### Scanner
 | **Responsibilities** |  **Collaborators** |
 |:--------------------:|:------------------:|
 | Opens camera         |                    |
-| Scan qr codes        |                    |
+| Scan QR codes        |                    |
 
 ### ScanError
 |           **Responsibilities**          | **Collaborators** |
 |:---------------------------------------:|:-----------------:|
-| on scan error displays an error message | Scanner           |
-| handles quit to main menu               |                   |
-| handles retry scan                      | Scanner           |
+| On scan error displays an error message | Scanner           |
+| Handles quit to main menu               |                   |
+| Handles retry scan                      | Scanner           |
 
 ### ShowMonInfo
 |                                     **Responsibilities**                                    | **Collaborators** |
 |:-------------------------------------------------------------------------------------------:|:-----------------:|
-| on successful scan display a monster, points associated with that monster, and monster name | Scanner           |
+| On successful scan display a monster, points associated with that monster, and monster name | Scanner           |
 
 ### GetMetaData
 |   **Responsibilities**  | **Collaborators** |
 |:-----------------------:|:-----------------:|
-| extract photo meta data | Scanner           |
+| Extract photo meta data | Scanner           |
 
 ### MonInfoActivity
 |                       **Responsibilities**                      | **Collaborators** |
 |:---------------------------------------------------------------:|:-----------------:|
 | Handles which data the user would like to save                  |                   |
-| handles geolocation data                                        | GetMetaData       |
-| handles if the user would like to save a picture of the qr code | Scanner           |
+| Handles geolocation data                                        | GetMetaData       |
+| Handles if the user would like to save a picture of the QR code | Scanner           |
 | The user can add additional comments                            |                   |
-| has a continue button to bring back to Scanner                  |                   |
+| Has a continue button to bring back to Scanner                  |                   |
 
 ## ◉ Social
 ### SocialMenu
 |                        **Responsibilities**                       | **Collaborators** |
 |:-----------------------------------------------------------------:|:-----------------:|
-| displays 4 buttons, the buttons will redirect to other activities |                   |
+| Displays 4 buttons, the buttons will redirect to other activities |                   |
 | Browse for Other Users                                            | BrowseActivity    |
 | Browse for QR Codes                                               | QRBrowseActivity  |
 | Leaderboards, displays play rank compared to other users          | LeaderActivity    |
@@ -68,16 +68,16 @@
 |  **Responsibilities**  | **Collaborators** |
 |:----------------------:|:-----------------:|
 | Hold info about player |                   |
-| start location         |                   |
-| device/player name     |                   |
-| points                 |                   |
+| Start location         |                   |
+| Device/player name     |                   |
+| Points                 |                   |
 | Monsters held          | InventoryDB       |
 
 ### PlayerSettings
 |                    **Responsibilities**                   | **Collaborators** |
 |:---------------------------------------------------------:|:-----------------:|
 | Allows the user to change their username and contact info |                   |
-| updates the userDB                                        | userDB            |
+| Updates the userDB                                        | userDB            |
 
 ### BrowseActivity
 | **Responsibilities**                 | **Collaborators** |
@@ -89,9 +89,9 @@
 ### MonsterInfo
 |                  **Responsibilities**                  |  **Collaborators**  |
 |:------------------------------------------------------:|:-------------------:|
-| displays info about a monster                          |                     |
-| gets info from MonsterDB                               | monsterDB           |
-| shows who caught the monster using inventoryDB         | inventoryDB         |
+| Displays info about a monster                          |                     |
+| Gets info from MonsterDB                               | monsterDB           |
+| Shows who caught the monster using inventoryDB         | inventoryDB         |
 | Monster can be deleted from a player's inventory       | inventoryDB         |
 | A monster has a location which can be shown on the map | MonsterLocationIcon | 
 
@@ -113,69 +113,69 @@
 ### LeaderBoardActivity
 |          **Responsibilities**          | **Collaborators** |
 |:--------------------------------------:|:-----------------:|
-| display leader board with sort feature | scoresDB          |
-| show user names from usersDB           | userDB            |
+| Display leader board with sort feature | scoresDB          |
+| Show user names from usersDB           | userDB            |
 
 ### QRBrowseActivity
 |          **Responsibilities**                 |   **Collaborators**    |
 |:---------------------------------------------:|:----------------------:|
-| display monsters using sort feature           | monsterDB              |
-| show monsters and their associated score      | monsterDB              |
-| allow user to select a monster                | SelectedMonsterActivity|
+| Display monsters using sort feature           | monsterDB              |
+| Show monsters and their associated score      | monsterDB              |
+| Allow user to select a monster                | SelectedMonsterActivity|
 
 ### SelectedMonsterActivity
 |          **Responsibilities**                      |**Collaborators**|
 |:--------------------------------------------------:|:---------------:|
-| show monsters score and location                   | monsterDB       |
-| show number of players who have caught the monster | inventoryDB     |
-| allow user to see the monster location on a map    | MonsterMap      |
+| Show monsters score and location                   | monsterDB       |
+| Show number of players who have caught the monster | inventoryDB     |
+| Allow user to see the monster location on a map    | MonsterMap      |
 
 ## ◉ Databases / Collections
 ### userDB
 |   **Responsibilities**  | **Collaborators** |
 |:-----------------------:|:-----------------:|
-| holds info about player |                   |
-| name                    |                   |
-| location                |                   |
+| Holds info about player |                   |
+| Name                    |                   |
+| Location                |                   |
 
 ### inventoryDB
 |           **Responsibilities**           | **Collaborators** |
 |:----------------------------------------:|:-----------------:|
-| holds info on a player's inventory       |                   |
-| uid                                      |                   |
-| monster's caught                         |                   |
-| location at where the monster was caught |                   |
+| Holds info on a player's inventory       |                   |
+| UID                                      |                   |
+| Monster's caught                         |                   |
+| Location at where the monster was caught |                   |
 
 ### scoresDB
 |       **Responsibilities**      | **Collaborators** |
 |:-------------------------------:|:-----------------:|
-| holds info on a player's points |                   |
-| uid                             |                   |
-| total points                    |                   |
+| Holds info on a player's points |                   |
+| UID                             |                   |
+| Total points                    |                   |
 
 ### commentsDB
 |       **Responsibilities**           | **Collaborators** |
 |:------------------------------------:|:-----------------:|
-| holds comments for a players monster |                   |
-| uid                                  |                   |
-| comments made by users               |                   |
+| Holds comments for a players monster |                   |
+| UID                                  |                   |
+| Comments made by users               |                   |
 
 ### monsterDB
 |   **Responsibilities**   | **Collaborators** |
 |:------------------------:|:-----------------:|
-| holds info about monster |                   |
-| mid                      |                   |
-| name                     |                   |
-| location                 |                   |
-| score                    |                   |
-| picture                  |                   |
+| Holds info about monster |                   |
+| MID                      |                   |
+| Name                     |                   |
+| Location                 |                   |
+| Score                    |                   |
+| Picture                  |                   |
 
 ## ◉ Map
 ### MonsterMap
 |                         **Responsibilities**                         |  **Collaborators**  |
 |:--------------------------------------------------------------------:|:-------------------:|
-| displays a map with player location and location of scanned monsters |                     |
-| displays an icon that shows where monsters have been scanned         | MonsterLocationIcon |
+| Displays a map with player location and location of scanned monsters |                     |
+| Displays an icon that shows where monsters have been scanned         | MonsterLocationIcon |
 
 ### MonsterLocationIcon
 |                  **Responsibilities**                  | **Collaborators** |
