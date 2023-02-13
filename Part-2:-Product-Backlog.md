@@ -3,7 +3,7 @@ The table below displays the user stories in descending order of risk level and 
 
 Note: This product backlog is not final and will be updated as changes are made to the product throughout the project.
 
-+-----------------+------------------------------------------------------------------------------------+------------+--------------+
+
 | User Story Code |                               User Story Description                               | Risk Level | Story Points |
 +-----------------+------------------------------------------------------------------------------------+------------+--------------+
 | US 08.02.01     | Enable decline of geolocation recording                                            | High       | 13           |
