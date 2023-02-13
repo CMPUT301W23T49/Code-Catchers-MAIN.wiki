@@ -99,13 +99,13 @@ Note: This product backlog is not final and will be updated as changes are made 
 [US 07.02.01 - Highest scoring unique QR code](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/18)
 
 ## * US 08.01.01
-
+[US 08.01.01 - Save score without code](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/21)
 
 ## * US 08.02.01
-
+[US 08.02.01 - Enable decline of geolocation](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/22)
 
 ## * US 09.01.01
-
+[US 09.01.01 - Converting Images to lower resolution](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/23)
 
 
 
