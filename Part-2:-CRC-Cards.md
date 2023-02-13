@@ -1,4 +1,4 @@
-## ◉ Login/Create an Account
+## Login/Create an Account
 ### CreateAccountActivity
 |                    **Responsibilities**                    | **Collaborators** |
 |:----------------------------------------------------------:|:-----------------:|
