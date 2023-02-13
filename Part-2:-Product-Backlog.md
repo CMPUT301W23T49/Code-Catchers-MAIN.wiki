@@ -36,75 +36,76 @@ Note: This product backlog is not final and will be updated as changes are made 
 
 ## US 01.01.01
 [US 01.01.01 - Add new QR code](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/1)
-## * US 01.02.01
+
+## US 01.02.01
 [US 01.02.01 - View QR codes added to account](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/2)
 
-## * US 01.03.01
+## US 01.03.01
 [US 01.03.01 - Remove QR codes from account](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/3)
 
-## * US 01.04.01
+## US 01.04.01
 [US 01.04.01 - View highest and lowest scores ](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/4)
 
-## * US 01.05.01
+## US 01.05.01
 [US 01.05.01 - View sum of scores](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/5)
 
-## * US 01.06.01
+## US 01.06.01
 [US 01.06.01 - View the total number of QR codes](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/6)
 
 
-## * US 01.07.01
+## US 01.07.01
 [US 01.07.01 - Display a list of other players and their profiles](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/7)
 
 
-## * US 02.01.01
+## US 02.01.01
 [US 02.01.01 - Implement QR code scanning functionality with the app](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/8)
 
-## * US 02.02.01
+## US 02.02.01
 [US 02.01.01 - Implement QR code scanning functionality with the app ](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/8)
 
 
-## * US 02.03.01
+## US 02.03.01
 [US 02.03.01 - Implement a public database of QR code scans made by other players](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/10)
 
-## * US 02.04.01
+## US 02.04.01
 [US 02.04.01 - Implement a system to track QR codes scanned by other players](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/11)
 
 
-## * US 02.05.01
+## US 02.05.01
 [US 02.05.01 - Create a system to assign human-readable names to](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/12)
 
-## * US 02.06.01
+## US 02.06.01
 [US 02.06.01 - Create a visual representation algorithm that generates a unique image for each QR](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/13)
 
 
-## * US 04.01.01
+## US 04.01.01
 [US 04.01.01 - Create a player profile page for each player](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/14)
 
-## * US 04.02.01
+## US 04.02.01
 [US 04.02.01 - Create alternative methods of player authentication](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/15)
 
-## * US 05.01.01
+## US 05.01.01
 [US 05.01.01 - Design a search interface for players](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/19)
 
-## * US 05.02.01
+## US 05.02.01
 [US 05.02.01 - Design a search interface for nearby QR codes](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/16)
 
-## * US 06.01.01
+## US 06.01.01
 [US 06.01.01 - Design a map interface for displaying geo-location of nearby QR codes ](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/20)
 
-## * US 07.01.01
+## US 07.01.01
 [US 07.01.01 - See high scores](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/17)
 
-## * US 07.02.01
+## US 07.02.01
 [US 07.02.01 - Highest scoring unique QR code](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/18)
 
-## * US 08.01.01
+## US 08.01.01
 [US 08.01.01 - Save score without code](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/21)
 
-## * US 08.02.01
+## US 08.02.01
 [US 08.02.01 - Enable decline of geolocation](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/22)
 
-## * US 09.01.01
+## US 09.01.01
 [US 09.01.01 - Converting Images to lower resolution](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/23)
 
 
