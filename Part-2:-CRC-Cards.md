@@ -55,6 +55,15 @@
 | has a continue button to bring back to Scanner                  |                   |
 
 ## ◉ Social
+### SocialMenu
+|                        **Responsibilities**                       | **Collaborators** |
+|:-----------------------------------------------------------------:|:-----------------:|
+| displays 4 buttons, the buttons will redirect to other activities |                   |
+| Browse for Other Users                                            | BrowseActivity    |
+| Browse for QR Codes                                               | QRBrowseActivity  |
+| Leaderboards, displays play rank compared to other users          | LeaderActivity    |
+| My Profile will display the current player's profile              | PlayerProfile     |
+
 ### PlayerProfile
 |  **Responsibilities**  | **Collaborators** |
 |:----------------------:|:-----------------:|
