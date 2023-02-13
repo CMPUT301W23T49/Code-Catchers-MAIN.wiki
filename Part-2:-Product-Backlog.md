@@ -54,16 +54,15 @@ Note: This product backlog is not final and will be updated as changes are made 
 
 ## US 01.05.01
 [US 01.05.01 - View sum of scores](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/5)
-<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588747-b322cd9a-f8bc-42a1-9be5-a510a2047a0c.png">
+<img width="676" alt="image" src="https://user-images.githubusercontent.com/58762789/218590342-8fbc3092-03de-4adf-841a-3e68823ff71e.png">
 
 ## US 01.06.01
 [US 01.06.01 - View the total number of QR codes](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/6)
-<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588768-4a57e28b-be51-4a48-93e6-c43a5b868e5b.png">
-
+<img width="669" alt="image" src="https://user-images.githubusercontent.com/58762789/218590267-03157591-3b57-4f64-9fea-6ac0ae7329c4.png">
 
 ## US 01.07.01
 [US 01.07.01 - Display a list of other players and their profiles](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/7)
-<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588787-59d3fb24-0ed8-461f-92d0-96a5cb439148.png">
+<img width="684" alt="image" src="https://user-images.githubusercontent.com/58762789/218590209-6314254e-3743-484c-8aa7-431a59c6c3fb.png">
 
 
 ## US 02.01.01
