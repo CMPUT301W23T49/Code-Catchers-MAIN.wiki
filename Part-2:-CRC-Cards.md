@@ -79,6 +79,12 @@
 | Handles search queries            | PlayerProfile     |
 | Show list of players from search  | PlayerProfile     |
 
+### OtherPlayerProfile
+|       **Responsibilities**    | **Collaborators** |
+|:----------------------------:	|:-----------------:|
+| Hold info about other player 	| PlayerProfile     |
+|  Show other players monsters 	| PlayerProfile     |
+
 ### LeaderBoardActivity
 |          **Responsibilities**          | **Collaborators** |
 |:--------------------------------------:|:-----------------:|
