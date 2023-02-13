@@ -1,4 +1,4 @@
-## ◉ Camera
+## ◉ Scan QR Codes
 ### Scanner
 | **Responsibilities** |  **Collaborators** |
 |:--------------------:|:------------------:|
