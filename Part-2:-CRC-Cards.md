@@ -119,7 +119,7 @@
 |          **Responsibilities**                 | **Collaborators** |
 |:---------------------------------------------:|:-----------------:|
 | display monsters using sort feature           | monsterDB         |
-| show monsters and their associated  score     | monsterDB         |
+| show monsters and their associated score      | scoresDB         |
 
 
 ## ◉ Databases / Collections
@@ -151,6 +151,16 @@
 | holds comments for a players monster |                   |
 | uid                                  |                   |
 | comments made by users               |                   |
+
+### monsterDB
+|   **Responsibilities**   | **Collaborators** |
+|:------------------------:|:-----------------:|
+| holds info about monster |                   |
+| mid                      |                   |
+| name                     |                   |
+| location                 |                   |
+| score                    |                   |
+| picture                  |                   |
 
 ## ◉ Map
 ### MonsterMap
