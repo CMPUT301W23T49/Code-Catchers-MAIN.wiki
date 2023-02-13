@@ -32,7 +32,7 @@ Note: This product backlog is not final and will be updated as changes are made 
 
 # Issues Records and Kanban Boards
 
-* US 01.01.01
+* ##US 01.01.01
 * US 01.02.01
 * US 01.03.01
 * US 01.04.01
