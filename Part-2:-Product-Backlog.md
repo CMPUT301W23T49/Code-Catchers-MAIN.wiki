@@ -68,11 +68,12 @@ Note: This product backlog is not final and will be updated as changes are made 
 
 ## US 02.01.01
 [US 02.01.01 - Implement QR code scanning functionality with the app](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/8)
-<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588825-b864d314-2062-4500-bc40-363d61640d84.png">
+<img width="785" alt="image" src="https://user-images.githubusercontent.com/58762789/218589957-22526717-94fd-4cd7-9210-7bb2fc3b2d8d.png">
 
 ## US 02.02.01
 [US 02.01.01 - Implement QR code scanning functionality with the app ](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/8)
-<img width="751" alt="image" src="https://user-images.githubusercontent.com/58762789/218589787-aebbac6f-1ed3-40ee-b670-01a7442da25a.png">
+![image](https://user-images.githubusercontent.com/58762789/218589986-fbf74d5e-17e0-428f-814a-02c9f60adf00.png)
+<img width="757" alt="image" src="https://user-images.githubusercontent.com/58762789/218590049-22fcd01c-1ca4-43d3-a81f-6a43f8b4ef8f.png">
 
 
 ## US 02.03.01
