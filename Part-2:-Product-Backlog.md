@@ -38,43 +38,55 @@ Note: This product backlog is not final and will be updated as changes are made 
 
 ## US 01.01.01
 [US 01.01.01 - Add new QR code](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/1)
+<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588628-4cab1332-7a96-4108-abad-c0ae8a53e6d5.png">
 
 ## US 01.02.01
 [US 01.02.01 - View QR codes added to account](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/2)
+<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588673-8e361e78-b9d6-4234-8a36-7f5e5bb57f84.png">
 
 ## US 01.03.01
 [US 01.03.01 - Remove QR codes from account](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/3)
+<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588694-d94c2ab2-0083-4849-bb3d-198f139608f0.png">
 
 ## US 01.04.01
 [US 01.04.01 - View highest and lowest scores ](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/4)
+<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588721-6db308da-f257-4577-9aab-83cfd8e1c072.png">
 
 ## US 01.05.01
 [US 01.05.01 - View sum of scores](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/5)
+<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588747-b322cd9a-f8bc-42a1-9be5-a510a2047a0c.png">
 
 ## US 01.06.01
 [US 01.06.01 - View the total number of QR codes](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/6)
+<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588768-4a57e28b-be51-4a48-93e6-c43a5b868e5b.png">
 
 
 ## US 01.07.01
 [US 01.07.01 - Display a list of other players and their profiles](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/7)
+<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588787-59d3fb24-0ed8-461f-92d0-96a5cb439148.png">
 
 
 ## US 02.01.01
 [US 02.01.01 - Implement QR code scanning functionality with the app](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/8)
+<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588825-b864d314-2062-4500-bc40-363d61640d84.png">
 
 ## US 02.02.01
 [US 02.01.01 - Implement QR code scanning functionality with the app ](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/8)
+<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588849-8ac4f5a4-bc35-4690-833d-975c0dbc4bcf.png">
 
 
 ## US 02.03.01
 [US 02.03.01 - Implement a public database of QR code scans made by other players](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/10)
+<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588872-6abafb30-8695-4ea0-b374-7cdcbcceabb5.png">
 
 ## US 02.04.01
 [US 02.04.01 - Implement a system to track QR codes scanned by other players](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/11)
+<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588888-8d14e4f3-f1f7-4339-94c1-9c4beccaccbe.png">
 
 
 ## US 02.05.01
 [US 02.05.01 - Create a system to assign human-readable names to](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/12)
+<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588910-cebceba0-a915-446f-a61b-f1460645c64e.png">
 
 ## US 02.06.01
 [US 02.06.01 - Create a visual representation algorithm that generates a unique image for each QR](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/13)
