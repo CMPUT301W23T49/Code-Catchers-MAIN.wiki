@@ -118,6 +118,10 @@
 ## ◉ Databases / Collections
 ### InventoryDB
 
+### UserDB
+
+### scoresDB
+
 
 ## ◉ Map
 ### MonsterMap
