@@ -99,7 +99,7 @@
 | display leader board with sort feature | scoresDB          |
 | show user names from usersDB           | userDB            |
 
-## ◉ Wallet
+## ◉ Databases / Collections
 ### Wallet
 | **Responsibilities** | **Collaborators** |
 |:--------------------:|:-----------------:|
