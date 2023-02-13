@@ -86,3 +86,6 @@
 | Hold QR codes        |                   |
 | Hold Monsters        |                   |
 | show points          |                   |
+
+## ◉ Map
+### MonsterMap
