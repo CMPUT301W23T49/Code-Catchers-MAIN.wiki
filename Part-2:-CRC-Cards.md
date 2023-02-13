@@ -89,3 +89,12 @@
 
 ## ◉ Map
 ### MonsterMap
+|                         **Responsibilities**                         |  **Collaborators**  |
+|:--------------------------------------------------------------------:|:-------------------:|
+| displays a map with player location and location of scanned monsters |                     |
+| displays an icon that shows where monsters have been scanned         | MonsterLocationIcon |
+
+### MonsterLocationIcon
+|                  **Responsibilities**                  | **Collaborators** |
+|:------------------------------------------------------:|:-----------------:|
+| On press display monster info and distance from player |                   |
