@@ -7,6 +7,11 @@
 | the user can also set their contact info, stored in userDB | userDB            |
 | continue button to move to the main menu                   | continueButton    |
 
+### ContinueButton
+|           **Responsibilities**           | **Collaborators** |
+|:----------------------------------------:|:-----------------:|
+| moves to the main menu activity on press | MainMenu          |
+
 ## ◉ Scan QR Codes
 ### Scanner
 | **Responsibilities** |  **Collaborators** |
