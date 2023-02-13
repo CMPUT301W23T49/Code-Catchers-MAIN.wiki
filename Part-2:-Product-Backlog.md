@@ -33,12 +33,11 @@ Note: This product backlog is not final and will be updated as changes are made 
 
 
 # Issues Records and Kanban Boards
-
 ![](https://github.com/orgs/CMPUT301W23T49/projects/1)
+<img width="810" alt="image" src="https://user-images.githubusercontent.com/58762789/218586619-9dede647-7084-4aa4-b09e-51bd4e5807d5.png">
 
 ## US 01.01.01
 [US 01.01.01 - Add new QR code](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/1)
-<img width="810" alt="image" src="https://user-images.githubusercontent.com/58762789/218586619-9dede647-7084-4aa4-b09e-51bd4e5807d5.png">
 
 ## US 01.02.01
 [US 01.02.01 - View QR codes added to account](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/2)
