@@ -74,10 +74,10 @@
 | QR codes scanned       |                   |
 
 ### SearchPlayer
-| Responsibilities                  	| Collaborators 	|
-|-----------------------------------	|---------------	|
-| Handles search queries            	| PlayerProfile 	|
-| Show list of profiles from search 	| PlayerProfile 	|
+| **Responsibilities**              | **Collaborators** |
+|:---------------------------------:|:-----------------:|
+| Handles search queries            | PlayerProfile     |
+| Show list of players from search  | PlayerProfile     |
 
 ## ◉ Wallet
 ### Wallet
