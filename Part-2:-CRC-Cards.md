@@ -1,5 +1,10 @@
 ## ◉ Login/Create an Account
 ### CreateAccountActivity
+|                    **Responsibilities**                    | **Collaborators** |
+|:----------------------------------------------------------:|:-----------------:|
+| Allows new users to create an account                      |                   |
+| the user can enter a user name, stored in userDB           | userDB            |
+| the user can also set their contact info, stored in userDB | userDB            |
 
 ## ◉ Scan QR Codes
 ### Scanner
