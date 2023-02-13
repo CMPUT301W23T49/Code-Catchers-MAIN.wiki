@@ -72,24 +72,26 @@ Note: This product backlog is not final and will be updated as changes are made 
 
 ## US 02.02.01
 [US 02.01.01 - Implement QR code scanning functionality with the app ](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/8)
-<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588849-8ac4f5a4-bc35-4690-833d-975c0dbc4bcf.png">
+<img width="751" alt="image" src="https://user-images.githubusercontent.com/58762789/218589787-aebbac6f-1ed3-40ee-b670-01a7442da25a.png">
 
 
 ## US 02.03.01
 [US 02.03.01 - Implement a public database of QR code scans made by other players](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/10)
-<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588872-6abafb30-8695-4ea0-b374-7cdcbcceabb5.png">
+<img width="788" alt="image" src="https://user-images.githubusercontent.com/58762789/218589714-d694aceb-4e41-482f-8ff2-472a80bb8188.png">
+
 
 ## US 02.04.01
 [US 02.04.01 - Implement a system to track QR codes scanned by other players](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/11)
-<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588888-8d14e4f3-f1f7-4339-94c1-9c4beccaccbe.png">
+<img width="755" alt="image" src="https://user-images.githubusercontent.com/58762789/218589649-e8a6da32-7e6b-4e37-b335-ca035e75c6da.png">
 
 
 ## US 02.05.01
 [US 02.05.01 - Create a system to assign human-readable names to](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/12)
-<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588910-cebceba0-a915-446f-a61b-f1460645c64e.png">
+<img width="787" alt="image" src="https://user-images.githubusercontent.com/58762789/218589583-84b603e6-f033-4e9a-a9cd-23a3b22836f4.png">
+
 
 ## US 02.06.01
-[US 02.06.01 - Create a visual representation algorithm that generates a unique image for each QR](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/13)
+[US 02.06.01 - Create a visual representation algorithm that generates a unique image for each QR]<img width="748" alt="image" src="https://user-images.githubusercontent.com/58762789/218589522-7549ff94-10f5-4571-801f-a02907119a1a.png">
 
 
 ## US 04.01.01
