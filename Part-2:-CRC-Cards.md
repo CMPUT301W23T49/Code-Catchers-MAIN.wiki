@@ -85,6 +85,14 @@
 |         Hold info about other player        	| PlayerProfile |
 | Show other players monsters by sort feature 	|    scoresDB   |
 
+### PlayerMonsterActivity
+|             **Responsibilities**             	| **Collaborators** 	|
+|:----------------------------------------:	|:-------------:	|
+|        Show other players monster        	| PlayerProfile 	|
+|            Show monster score            	|    scoresDB   	|
+|             Monster location             	|   MonsterMap  	|
+| Allow user to comment on players monster 	| PlayerProfile 	|
+
 ### LeaderBoardActivity
 |          **Responsibilities**          | **Collaborators** |
 |:--------------------------------------:|:-----------------:|
