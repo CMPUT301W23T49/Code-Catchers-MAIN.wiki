@@ -5,6 +5,11 @@
 | Opens camera         |                    |
 | Scan qr codes        |                    |
 
+### ShowMonInfo
+|                                     **Responsibilities**                                    | **Collaborators** |
+|:-------------------------------------------------------------------------------------------:|:-----------------:|
+| on successful scan display a monster, points associated with that monster, and monster name | Scanner           |
+
 ### GetMetaData
 |   **Responsibilities**  | **Collaborators** |
 |:-----------------------:|:-----------------:|
