@@ -22,6 +22,15 @@
 |:-----------------------:|:-----------------:|
 | extract photo meta data | Scanner           |
 
+### MonInfoActivity
+|                       **Responsibilities**                      | **Collaborators** |
+|:---------------------------------------------------------------:|:-----------------:|
+| Handles which data the user would like to save                  |                   |
+| handles geolocation data                                        | GetMetaData       |
+| handles if the user would like to save a picture of the qr code | Scanner           |
+| The user can add additional comments                            |                   |
+| has a continue button to bring back to Scanner                  |                   |
+
 ## ◉ Player Profile
 ### PlayerProfile
 |  **Responsibilities**  | **Collaborators** |
