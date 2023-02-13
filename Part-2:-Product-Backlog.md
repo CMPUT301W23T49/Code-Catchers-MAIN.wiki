@@ -34,6 +34,8 @@ Note: This product backlog is not final and will be updated as changes are made 
 
 # Issues Records and Kanban Boards
 
+![](https://github.com/orgs/CMPUT301W23T49/projects/1)
+
 ## US 01.01.01
 [US 01.01.01 - Add new QR code](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/1)
 
