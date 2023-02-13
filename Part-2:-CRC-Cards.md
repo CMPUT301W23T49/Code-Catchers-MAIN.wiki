@@ -132,6 +132,11 @@
 | location at where the monster was caught |                   |
 
 ### scoresDB
+|       **Responsibilities**      | **Collaborators** |
+|:-------------------------------:|:-----------------:|
+| holds info on a player's points |                   |
+| uid                             |                   |
+| total points                    |                   |
 
 ## ◉ Map
 ### MonsterMap
