@@ -34,19 +34,19 @@ Note: This product backlog is not final and will be updated as changes are made 
 
 # Issues Records and Kanban Boards
 ![](https://github.com/orgs/CMPUT301W23T49/projects/1)
-<img width="810" alt="image" src="https://user-images.githubusercontent.com/58762789/218586619-9dede647-7084-4aa4-b09e-51bd4e5807d5.png">
 
 ## US 01.01.01
 [US 01.01.01 - Add new QR code](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/1)
-<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588628-4cab1332-7a96-4108-abad-c0ae8a53e6d5.png">
+<img width="461" alt="2023-02-13_15 17 28" src="https://user-images.githubusercontent.com/61920491/218589293-e77891ad-4584-4666-9585-d854d1edd50c.png">
 
 ## US 01.02.01
 [US 01.02.01 - View QR codes added to account](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/2)
-<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588673-8e361e78-b9d6-4234-8a36-7f5e5bb57f84.png">
+<img width="456" alt="Screen Shot 2023-02-13 at 3 17 54 PM" src="https://user-images.githubusercontent.com/61920491/218589371-511ef54f-7b79-4fad-bf21-447af2c3e915.png">
 
 ## US 01.03.01
 [US 01.03.01 - Remove QR codes from account](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/3)
-<img width="497" alt="image" src="https://user-images.githubusercontent.com/61920491/218588694-d94c2ab2-0083-4849-bb3d-198f139608f0.png">
+<img width="456" alt="Screen Shot 2023-02-13 at 3 18 25 PM" src="https://user-images.githubusercontent.com/61920491/218589402-a4c87321-be2f-4187-bf26-99ded9d71dd5.png">
+
 
 ## US 01.04.01
 [US 01.04.01 - View highest and lowest scores ](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/4)
