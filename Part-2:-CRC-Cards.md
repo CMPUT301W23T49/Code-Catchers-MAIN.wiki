@@ -117,11 +117,18 @@
 | show user names from usersDB           | userDB            |
 
 ### QRBrowseActivity
-|          **Responsibilities**                 | **Collaborators** |
-|:---------------------------------------------:|:-----------------:|
-| display monsters using sort feature           | monsterDB         |
-| show monsters and their associated score      | monsterDB         |
+|          **Responsibilities**                 |   **Collaborators**    |
+|:---------------------------------------------:|:----------------------:|
+| display monsters using sort feature           | monsterDB              |
+| show monsters and their associated score      | monsterDB              |
+| allow user to select a monster                | SelectedMonsterActivity|
 
+### SelectedMonsterActivity
+|          **Responsibilities**                      |**Collaborators**|
+|:--------------------------------------------------:|:---------------:|
+| show monsters score and location                   | monsterDB       |
+| show number of players who have caught the monster | inventoryDB     |
+| allow user to see the monster location on a map    | MonsterMap      |
 
 ## ◉ Databases / Collections
 ### userDB
