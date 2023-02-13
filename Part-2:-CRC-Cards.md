@@ -65,9 +65,10 @@
 | QR codes scanned       |                   |
 
 ### SearchPlayer
-| **Responsibilities** | **Collaborators** |
-|:--------------------:|:-----------------:|
-| find a player        | PlayerProfile     |
+| Responsibilities                  	| Collaborators 	|
+|-----------------------------------	|---------------	|
+| Handles search queries            	| PlayerProfile 	|
+| Show list of profiles from search 	| PlayerProfile 	|
 
 ## ◉ Wallet
 ### Wallet
