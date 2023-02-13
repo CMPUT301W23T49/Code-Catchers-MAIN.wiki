@@ -79,7 +79,7 @@
 | Allows the user to change their username and contact info |                   |
 | updates the userDB                                        | userDB            |
 
-### SearchPlayer
+### BrowseActivity
 | **Responsibilities**              | **Collaborators** |
 |:---------------------------------:|:-----------------:|
 | Handles search queries            | userDB            |
@@ -114,6 +114,13 @@
 |:--------------------------------------:|:-----------------:|
 | display leader board with sort feature | scoresDB          |
 | show user names from usersDB           | userDB            |
+
+### QRBrowseActivity
+|          **Responsibilities**                 | **Collaborators** |
+|:---------------------------------------------:|:-----------------:|
+| display monsters using sort feature           | monsterDB         |
+| show monsters and their associated  score     | monsterDB         |
+
 
 ## ◉ Databases / Collections
 ### userDB
