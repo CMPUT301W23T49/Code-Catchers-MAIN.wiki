@@ -117,11 +117,15 @@
 
 ## ◉ Databases / Collections
 ### InventoryDB
+|   **Responsibilities**  | **Collaborators** |
+|:-----------------------:|:-----------------:|
+| holds info about player |                   |
+| name                    |                   |
+| location                |                   |
 
 ### UserDB
 
 ### scoresDB
-
 
 ## ◉ Map
 ### MonsterMap
