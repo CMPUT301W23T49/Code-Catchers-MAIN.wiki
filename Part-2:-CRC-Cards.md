@@ -105,10 +105,9 @@
 ### PlayerMonsterActivity
 |             **Responsibilities**             	| **Collaborators** 	|
 |:----------------------------------------:	|:-------------:	|
-|        Show other players monster        	| PlayerProfile 	|
-|            Show monster score            	|    scoresDB   	|
-|             Monster location             	|   MonsterMap  	|
-| Allow user to comment on players monster 	| PlayerProfile 	|
+|        Show other players monster        	|    MonsterInfo	|
+|    Show comments from other users            	|    commentsDB   	|
+| Allow user to comment on players monster 	|    commentsDB 	|
 
 ### LeaderBoardActivity
 |          **Responsibilities**          | **Collaborators** |
