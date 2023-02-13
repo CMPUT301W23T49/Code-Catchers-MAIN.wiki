@@ -42,7 +42,7 @@ _Worth: Required_
 _Worth: 8%_
 * [ ] Due: Mon, Feb 13, 2023
 - Product Backlog purple
-- User Interface Mockups and StoryBoard Sequences
+- [User Interface Mockups](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/wiki/Storyboard-&-Diagram) and StoryBoard Sequences
 - Object-Oriented Analysis
 
 ```diff
