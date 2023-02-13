@@ -110,6 +110,6 @@ Note: This product backlog is not final and will be updated as changes are made 
 
 ## US 09.01.01
 [US 09.01.01 - Converting Images to lower resolution](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/23)
-
+<img width="691" alt="image" src="https://user-images.githubusercontent.com/58762789/218586836-8709f834-1172-408a-80e2-d8b13597b82f.png">
 
 
