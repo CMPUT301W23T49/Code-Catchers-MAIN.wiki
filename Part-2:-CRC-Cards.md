@@ -71,7 +71,7 @@
 | start location         |                   |
 | device/player name     |                   |
 | points                 |                   |
-| QR codes scanned       |                   |
+| Monsters held          | InventoryDB       |
 
 ### SearchPlayer
 | **Responsibilities**              | **Collaborators** |
@@ -101,12 +101,8 @@
 | show user names from usersDB           | userDB            |
 
 ## ◉ Databases / Collections
-### Wallet
-| **Responsibilities** | **Collaborators** |
-|:--------------------:|:-----------------:|
-| Hold QR codes        |                   |
-| Hold Monsters        |                   |
-| show points          |                   |
+### InventoryDB
+
 
 ## ◉ Map
 ### MonsterMap
