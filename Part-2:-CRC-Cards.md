@@ -73,6 +73,12 @@
 | points                 |                   |
 | Monsters held          | InventoryDB       |
 
+### PlayerSettings
+|                    **Responsibilities**                   | **Collaborators** |
+|:---------------------------------------------------------:|:-----------------:|
+| Allows the user to change their username and contact info |                   |
+| updates the userDB                                        | userDB            |
+
 ### SearchPlayer
 | **Responsibilities**              | **Collaborators** |
 |:---------------------------------:|:-----------------:|
