@@ -31,6 +31,11 @@
 | The user can add additional comments                            |                   |
 | has a continue button to bring back to Scanner                  |                   |
 
+### ScanMenuButton
+|        **Responsibilities**       | **Collaborators** |
+|:---------------------------------:|:-----------------:|
+| brings user back to the main menu |                   |
+
 ## ◉ Social
 ### PlayerProfile
 |  **Responsibilities**  | **Collaborators** |
