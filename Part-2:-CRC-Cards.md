@@ -31,7 +31,7 @@
 | The user can add additional comments                            |                   |
 | has a continue button to bring back to Scanner                  |                   |
 
-## ◉ Player Profile
+## ◉ Social
 ### PlayerProfile
 |  **Responsibilities**  | **Collaborators** |
 |:----------------------:|:-----------------:|
