@@ -124,6 +124,12 @@
 | location                |                   |
 
 ### inventoryDB
+|           **Responsibilities**           | **Collaborators** |
+|:----------------------------------------:|:-----------------:|
+| holds info on a player's inventory       |                   |
+| uid                                      |                   |
+| monster's caught                         |                   |
+| location at where the monster was caught |                   |
 
 ### scoresDB
 
