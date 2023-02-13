@@ -138,6 +138,13 @@
 | uid                             |                   |
 | total points                    |                   |
 
+### commentsDB
+|       **Responsibilities**           | **Collaborators** |
+|:------------------------------------:|:-----------------:|
+| holds comments for a players monster |                   |
+| uid                                  |                   |
+| comments made by users               |                   |
+
 ## ◉ Map
 ### MonsterMap
 |                         **Responsibilities**                         |  **Collaborators**  |
