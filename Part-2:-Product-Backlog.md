@@ -93,7 +93,8 @@ Note: This product backlog is not final and will be updated as changes are made 
 
 
 ## US 02.06.01
-[US 02.06.01 - Create a visual representation algorithm that generates a unique image for each QR]<img width="748" alt="image" src="https://user-images.githubusercontent.com/58762789/218589522-7549ff94-10f5-4571-801f-a02907119a1a.png">
+[US 02.06.01 - Create a visual representation algorithm that generates a unique image for each QR ](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/13)
+<img width="748" alt="image" src="https://user-images.githubusercontent.com/58762789/218589522-7549ff94-10f5-4571-801f-a02907119a1a.png">
 
 
 ## US 04.01.01
