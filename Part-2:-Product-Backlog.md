@@ -30,7 +30,32 @@ Note: This product backlog is not final and will be updated as changes are made 
 | US 09.01.01     | Converting Images to lower resolution                                              | Low        | 1            |
 | US 07.02.01     | Highest scoring unique QR code                                                     | Low        | 1            |
 
-
-
-
 # Issues Records and Kanban Boards
+
+US 01.01.01
+US 01.02.01
+US 01.03.01
+US 01.04.01
+US 01.05.01
+US 01.06.01
+US 01.07.01
+US 02.01.01
+US 02.02.01
+US 02.03.01
+US 02.04.01
+US 02.05.01
+US 02.06.01
+US 04.01.01
+US 04.02.01
+US 05.01.01
+US 05.02.01
+US 06.01.01
+US 07.01.01
+US 07.02.01
+US 08.01.01
+US 08.02.01
+US 09.01.01
+
+
+
+
