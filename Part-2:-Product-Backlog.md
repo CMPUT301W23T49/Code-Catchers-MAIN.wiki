@@ -34,9 +34,10 @@ Note: This product backlog is not final and will be updated as changes are made 
 
 # Issues Records and Kanban Boards
 
-
 ## US 01.01.01
+[US 01.01.01](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/1)
 ## * US 01.02.01
+
 ## * US 01.03.01
 ## * US 01.04.01
 ## * US 01.05.01
