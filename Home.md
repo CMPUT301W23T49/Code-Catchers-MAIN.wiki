@@ -42,9 +42,9 @@ _Worth: Required_
 + Project Part 2 -- Preparation 
 ```
 _Worth: 8%_
-* [ ] Due: Mon, Feb 13, 2023
+* [x] Due: Mon, Feb 13, 2023
 - Product Backlog purple
-- [User Interface Mockups](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/wiki/User-Interface-Mockups) and StoryBoard Sequences
+- [User Interface Mockups](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/wiki/Part-2:-User-Interface-Mockups) and [StoryBoard Sequences](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/wiki/Part-2:-Storyboard)
 - Object-Oriented Analysis
 
 ```diff
