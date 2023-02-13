@@ -14,6 +14,12 @@
 
 ## ◉ Main Menu
 ### MainMenuActivity
+|                   **Responsibilities**                  | **Collaborators** |
+|:-------------------------------------------------------:|:-----------------:|
+| displays 3 buttons, "Scan QR Code", "Social", and "Map" |                   |
+| when scan QR is pressed open the camera for scanning    | Scanner           |
+| when Social is pressed open SocialMenu                  | SocialMenu        |
+| when Map is pressed show the Map                        | MonsterMap        |
 
 ## ◉ Scan QR Codes
 ### Scanner
