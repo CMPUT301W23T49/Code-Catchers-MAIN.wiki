@@ -80,10 +80,11 @@
 | Show list of players from search  | userDB            |
 
 ### OtherPlayerProfile
-|               **Responsibilities**           	| Collaborators |
-|:-------------------------------------------:	|:-------------:|
-|         Hold info about other player        	| PlayerProfile |
-| Show other players monsters by sort feature 	|    scoresDB   |
+|               **Responsibilities**           	| **Collaborators**    |
+|:-------------------------------------------:	|:--------------------:|
+|         Hold info about other player        	| PlayerProfile        |
+| Show other players monsters by sort feature 	|    scoresDB          |
+| Allow user to select other players monster    | PlayerMonsterActivity|
 
 ### PlayerMonsterActivity
 |             **Responsibilities**             	| **Collaborators** 	|
