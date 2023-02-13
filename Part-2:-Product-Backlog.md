@@ -25,9 +25,9 @@ Note: This product backlog is not final and will be updated as changes are made 
 | US 01.05.01     | View sum of scores                                                                 | Low        | 2            |
 | US 01.04.01     | View highest and lowest scores                                                     | Low        | 2            |
 | US 01.06.01     | View the total number of QR codes                                                  | Low        | 2            |
-| US 01.03.01     | Remove QR codes from account                                                       | Low        | 3            |
-| US 01.01.01     | Add new QR code                                                                    | Low        | 3            |
-| US 01.02.01     | View QR codes added to account                                                     | Low        | 2            |
+| US 01.03.01     | Remove QR codes from account                                                       | Low        | 1            |
+| US 01.01.01     | Add new QR code                                                                    | Low        | 1            |
+| US 01.02.01     | View QR codes added to account                                                     | Low        | 1            |
 
 
 
