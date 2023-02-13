@@ -76,8 +76,8 @@
 ### SearchPlayer
 | **Responsibilities**              | **Collaborators** |
 |:---------------------------------:|:-----------------:|
-| Handles search queries            | PlayerProfile     |
-| Show list of players from search  | PlayerProfile     |
+| Handles search queries            | userDB            |
+| Show list of players from search  | userDB            |
 
 ### OtherPlayerProfile
 |       **Responsibilities**    | **Collaborators** |
