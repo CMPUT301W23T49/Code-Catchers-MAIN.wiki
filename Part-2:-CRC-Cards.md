@@ -79,6 +79,12 @@
 | Handles search queries            | PlayerProfile     |
 | Show list of players from search  | PlayerProfile     |
 
+### LeaderBoardActivity
+|          **Responsibilities**          | **Collaborators** |
+|:--------------------------------------:|:-----------------:|
+| display leader board with sort feature | scoresDB          |
+| show user names from usersDB           | userDB            |
+
 ## ◉ Wallet
 ### Wallet
 | **Responsibilities** | **Collaborators** |
