@@ -1,3 +1,6 @@
+## ◉ Login/Create an Account
+### CreateAccountActivity
+
 ## ◉ Scan QR Codes
 ### Scanner
 | **Responsibilities** |  **Collaborators** |
