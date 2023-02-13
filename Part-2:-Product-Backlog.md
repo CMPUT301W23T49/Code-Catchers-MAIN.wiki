@@ -51,7 +51,7 @@ Note: This product backlog is not final and will be updated as changes are made 
 | US 09.01.01     | Converting Images to lower resolution                                              | Low        | 1            |
 +-----------------+------------------------------------------------------------------------------------+------------+--------------+
 | US 07.02.01     | Highest scoring unique QR code                                                     | Low        | 1            |
-+-----------------+------------------------------------------------------------------------------------+------------+--------------+
+
 
 
 
