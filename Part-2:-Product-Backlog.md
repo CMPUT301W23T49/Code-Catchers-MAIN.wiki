@@ -83,25 +83,37 @@ Note: This product backlog is not final and will be updated as changes are made 
 
 ## US 04.01.01
 [US 04.01.01 - Create a player profile page for each player](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/14)
+<img width="695" alt="image" src="https://user-images.githubusercontent.com/58762789/218588080-1d01a8c2-58b9-49a8-8948-4044f7b0cfe1.png">
+
 
 ## US 04.02.01
 [US 04.02.01 - Create alternative methods of player authentication](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/15)
+<img width="711" alt="image" src="https://user-images.githubusercontent.com/58762789/218587991-7c7c24c1-e578-4672-9855-d0d8bc853bd8.png">
+
 
 ## US 05.01.01
 [US 05.01.01 - Design a search interface for players](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/19)
+<img width="689" alt="image" src="https://user-images.githubusercontent.com/58762789/218587905-6f7890b0-d3fe-459a-97d5-aed9d2fbfaf3.png">
+
 
 ## US 05.02.01
 [US 05.02.01 - Design a search interface for nearby QR codes](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/16)
+<img width="695" alt="image" src="https://user-images.githubusercontent.com/58762789/218587813-4f887421-61b9-413a-9f95-03d2df7e704d.png">
 
 
 ## US 06.01.01
 [US 06.01.01 - Design a map interface for displaying geo-location of nearby QR codes ](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/20)
+<img width="818" alt="image" src="https://user-images.githubusercontent.com/58762789/218587752-87d6d5cf-da6b-4ccc-aa7c-8faf6082b8e4.png">
 
 ## US 07.01.01
 [US 07.01.01 - See high scores](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/17)
+<img width="695" alt="image" src="https://user-images.githubusercontent.com/58762789/218587653-5e711bd1-2ff4-427f-ba43-52d454229abd.png">
+
 
 ## US 07.02.01
 [US 07.02.01 - Highest scoring unique QR code](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/18)
+<img width="694" alt="image" src="https://user-images.githubusercontent.com/58762789/218587498-d5e1cf0a-c957-4906-93e2-02e4f0aae519.png">
+
 
 ## US 08.01.01
 [US 08.01.01 - Save score without code](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/issues/21)
