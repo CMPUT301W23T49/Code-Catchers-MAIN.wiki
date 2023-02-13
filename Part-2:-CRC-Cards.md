@@ -80,10 +80,11 @@
 | updates the userDB                                        | userDB            |
 
 ### BrowseActivity
-| **Responsibilities**              | **Collaborators** |
-|:---------------------------------:|:-----------------:|
-| Handles search queries            | userDB            |
-| Show list of players from search  | userDB            |
+| **Responsibilities**                 | **Collaborators** |
+|:------------------------------------:|:-----------------:|
+| Handles search queries               | userDB            |
+| Show list of players from search     | userDB            |
+| Allow user to view a players profile | OtherPlayerProfile|
 
 ### MonsterInfo
 |                  **Responsibilities**                  |  **Collaborators**  |
@@ -119,7 +120,7 @@
 |          **Responsibilities**                 | **Collaborators** |
 |:---------------------------------------------:|:-----------------:|
 | display monsters using sort feature           | monsterDB         |
-| show monsters and their associated score      | scoresDB         |
+| show monsters and their associated score      | monsterDB         |
 
 
 ## ◉ Databases / Collections
