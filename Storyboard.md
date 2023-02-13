@@ -1,3 +1,3 @@
 ### Storyboard:
 
-![Storyboard](https://user-images.githubusercontent.com/73564799/218351467-9cf87a80-d2c9-4aee-a969-cb14269bd705.png)
+[UI storyboard.pdf](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/files/10718452/UI.storyboard.pdf)
