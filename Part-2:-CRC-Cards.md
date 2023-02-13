@@ -12,6 +12,9 @@
 |:----------------------------------------:|:-----------------:|
 | moves to the main menu activity on press | MainMenu          |
 
+## ◉ Main Menu
+### MainMenuActivity
+
 ## ◉ Scan QR Codes
 ### Scanner
 | **Responsibilities** |  **Collaborators** |
