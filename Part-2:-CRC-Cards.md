@@ -116,14 +116,14 @@
 | show user names from usersDB           | userDB            |
 
 ## ◉ Databases / Collections
-### InventoryDB
+### userDB
 |   **Responsibilities**  | **Collaborators** |
 |:-----------------------:|:-----------------:|
 | holds info about player |                   |
 | name                    |                   |
 | location                |                   |
 
-### UserDB
+### inventoryDB
 
 ### scoresDB
 
