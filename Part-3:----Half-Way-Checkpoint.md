@@ -78,8 +78,10 @@ graph TD;
       * [ ]  Class: 
 
      * [ ] Screen 2.2.2 - Leaderboards
-       * [ ]  Class: 
-       * [ ]  Class: 
+       * [ ]  Class: Leaderboards
+       * [ ]  Class: LeaderboardsActivity
+       * [ ]  Class: LeaderboardsArrayAdapter
+       * [ ]  Class: Score
      
      * [ ] Screen 2.2.3 - My profile
        * [ ]  Class: 
