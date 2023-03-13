@@ -122,7 +122,7 @@ _Met online Friday 5-7 (3 hrs) and delegated next tasks for the week_
 * [x] Kyle
 * [x] Noah S
 
-# Goals
+## Goals
 * [x] Update progress
 * [x] Delegate tasks
 * [x] Make goals for the next meeting
@@ -181,11 +181,11 @@ _Regular lab meeting and TA update_
 _Regular lab meeting and TA update_
 ## Attendance
 * [x] Josie
-* [ ] Zhashe (sick-Updated through discord)
+* [ ] Zhashe (sick-Updated through discord video call)
 * [x] Mathew
-* [ ] Noah G (sick-Updated through discord)
-* [ ] Kyle (sick-Updated through discord)
-* [ ] Noah S (sick-Updated through discord)
+* [ ] Noah G (sick-Updated through discord video call)
+* [ ] Kyle (sick-Updated through discord video call)
+* [ ] Noah S (sick-Updated through discord video)
 
 ## Goals
 * [x] Update TA with progress
