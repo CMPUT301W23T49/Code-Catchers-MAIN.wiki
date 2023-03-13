@@ -47,9 +47,9 @@
 * [] 
 * [] 
 
-## [] Test Cases - Runnable intent tests for your model and control classes.
+## Test Cases - Runnable intent tests for your model and control classes.
 * 
 * 
 * 
 
-## [] Object-Oriented Design - UML class diagram
+## Object-Oriented Design - UML class diagram
