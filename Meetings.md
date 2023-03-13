@@ -137,9 +137,9 @@ _Met online Friday 5-7 (3 hrs) and delegated next tasks for the week_
   - Remove QR codes from my account.
 
 - Mathew
- - Implement the ability to search for players by username in the socials tab
- - Allow the player to search for specific players by username
- - Browse QR codes that other players have scanned.
+  - Implement the ability to search for players by username in the socials tab
+  - Allow the player to search for specific players by username
+  - Browse QR codes that other players have scanned.
 
 - Kyle
   - Camera stuff
