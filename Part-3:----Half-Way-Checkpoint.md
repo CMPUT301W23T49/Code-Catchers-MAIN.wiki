@@ -246,11 +246,37 @@ The table below displays the user stories in descending order of risk level and 
 
     * Kyle
       * Camera stuff
-         *. Converting Images to a lower resolution
+         * Converting Images to a lower resolution
+         * Browse by QR codes
+         * View the total number of QR codes
+         * Remove QR codes from the account
+         * Add a new QR code
+
   ## Mon Mar 6 - Sun Mar 12
-    * Josie
+     * Josie 
+      * Map with randomized location symbols
+      * Monster generator (visual representation of a QR code)
+      * Monster name generator (QR codes to have a unique human-readable name)
+      * Hash generator and converter to firebase
+      
     * Zhashe
+      * Implement a device-based authentication system for players.
+      * Hamburger fragment
+      * Remove QR codes from my account.
+
     * Mathew
-    * Noah G
+      * Implement the ability to search for players by username in the socials tab
+      * Allow the player to search for specific players by username
+      * Browse QR codes that other players have scanned.
+ 
+    * Noah E
+      * see the sum of scores of QR codes that I have scanned.
+      * Display player usernames with high scores
+
     * Kyle
-    * Noah S
+      * Camera stuff
+         * Converting Images to a lower resolution
+         * Browse by QR codes
+         * View the total number of QR codes
+         * Remove QR codes from the account
+         * Add a new QR code
