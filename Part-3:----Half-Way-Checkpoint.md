@@ -89,11 +89,11 @@ _Javadocs Checklist_
       * [ ]  Class: UserAdapter
       * [ ]  Class: UserProfileFragment
 
-     * [ ] Screen 2.2.2 - Leaderboards
-       * [ ]  Class: Leaderboards
-       * [ ]  Class: LeaderboardsActivity
-       * [ ]  Class: LeaderboardsArrayAdapter
-       * [ ]  Class: Score
+     * [x] Screen 2.2.2 - Leaderboards
+       * [x]  Class: Leaderboards
+       * [x]  Class: LeaderboardsActivity
+       * [x]  Class: LeaderboardsArrayAdapter
+       * [x]  Class: Score
      
      * [ ] Screen 2.2.3 - My profile
           * [x] Screen 2.2.3x - My monster
