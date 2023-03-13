@@ -195,8 +195,11 @@ The table below displays the user stories in descending order of risk level and 
 
 
 # ◉ User Interface Mockups and Storyboards
-* [ ] Update these diagrams
-* [ ] Include Below
+* [x] Update these diagrams
+* [x] Include Below
+[Storyboard.pdf](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/files/10962013/Group.31.1.pdf)
+![storyboard.png](https://user-images.githubusercontent.com/97582439/224833757-f1a6d423-783b-46cf-82b4-a0aa6cf5a1a6.png)
+
 
 
 
@@ -208,6 +211,8 @@ The table below displays the user stories in descending order of risk level and 
 
     * Zhashe
       * Hamburger fragment
+      * QR options fragment
+      * Monster settings fragment
 
     * Mathew
       * Allow the player to search for specific players by username
@@ -233,8 +238,8 @@ The table below displays the user stories in descending order of risk level and 
          * Hash generator and converter to firebase
       
     * Zhashe
-       * Hamburger fragment
-       
+       * View monster activity
+       * Save comments to database
           START:
          * Remove QR codes from my account.
          * Implement a device-based authentication system for players.
@@ -277,6 +282,10 @@ The table below displays the user stories in descending order of risk level and 
        * Implement a device-based authentication system for players.
        * Hamburger fragment
        * Remove QR codes from my account.
+       * QR code settings
+       * Viewable comment section on monsters
+       * Multiple comments saveable and viewable from database
+
 
     * Mathew
 
