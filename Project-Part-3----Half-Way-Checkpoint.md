@@ -1,8 +1,8 @@
 ## Code Base of Prototype
-* [x] Screen - Initial - Create an account ( User name, contact information)
-* [x] Screen - Second - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
+* [x] Screen 1 - Create an account ( User name: TEXTBOX, Contact information: TEXT BOX)
+* [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
 
-  * [x] 1. Scan QR Code Camera
+  * [x] Screen 2.1 - Scan QR Code Camera
     * [ ] Success screen
         * [x] Screen - Display Monster catch (Points, picture, name, and tap anywhere to continue)
         * [ ] Screen - Continue ( Geolocation, take a photo, comment )
@@ -10,14 +10,21 @@
     * [x] Scan Failure
       * [x] Screen - Could not scan (Quit to Menu, Retry )
 
-  * [ ] 2. Social Menu
-    * [ ] Browse by Users button
+  * [ ] Screen 2.2 Social Menu
+    * [ ] Screen 2.2.1 - Browse by Users button
         * [ ] Screen - Browse by user
         * [ ] Screen - Show best matches
         * [ ] Screen - User found
         * [ ] Screen - Clicked monster, show monster, comments
+     * [ ] Screen 2.2.2 - Leaderboards
+     * [ ] Screen 2.2.3 - My profile
+       * [ ] Screen - User Display
+         * [ ] Screen - Settings ( Username: TEXTBOX, Contact Information: TEXT BOX)
+       * [ ] Screen - Monster display
 
-  * [ ] 3. Map 
+
+
+  * [ ] Screen 2.3 Map 
     * [x] Screen - Opens Map with randomized locations
 
 ## Code Documentation
