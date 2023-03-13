@@ -1,17 +1,19 @@
 ## [] Code Base of Prototype
-* [] Code Base of Prototype
-* [] Code Documentation
-* [] Test Cases - Runnable intent tests for your model and control classes.
-* [x] Object-Oriented Design - UML class diagram
-* [x] Kyle
-* [x] Noah S
+* [x] Initial screen - Create an account
+* [x] Second screen - Main menu ( 1. Scan QR Code, 2. Social, 3. Map)
+* [] 1. [] Scan QR Code - Camera is opened [] Success screen [] Scan Failure
+* [] 
+* [] 
+* [] 
 
-## Goals
-* [x] Create Github
-* [x] Create Discord
-* [x] Create Google Drive
+## [] Code Documentation
+* [] 
+* [] 
+* [] 
 
-## Takeaways
-* First meeting with TA. Recurring meetings after every Tuesday lab.
-* Make sure to document meeting minutes every meeting from now on
-* Prepare questions for TAs in advance
+## [] Test Cases - Runnable intent tests for your model and control classes.
+* 
+* 
+* 
+
+## [] Object-Oriented Design - UML class diagram
