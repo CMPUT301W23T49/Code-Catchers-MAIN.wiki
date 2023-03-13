@@ -97,8 +97,9 @@ graph TD;
 * 
 
 # ◉ Object-Oriented Design
-* [ ] UML class diagram
-* [ ] Include Below
+* [x] UML class diagram
+* [x] Include Below
+![image](https://user-images.githubusercontent.com/58762789/224672863-928e12fe-b0bf-46aa-ba05-e4d07fb3ee49.png)
 
 # ◉ Product Backlog
 The table below displays the user stories in descending order of risk level and story points, where the risk level is classified as low, medium, or high, and the story points are measured on a scale from 1 to 13 using the Fibonacci sequence, this was determined based on an average of each member's interpretation of the user stories.
@@ -139,6 +140,8 @@ The table below displays the user stories in descending order of risk level and 
 # ◉ User Interface Mockups and Storyboards
 * [ ] Update these diagrams
 * [ ] Include Below
+
+
 
 # ◉ Sprint Planning and Reviews
 * [ ] Record of user stories planned for each intermediate week sprint at its start, including who is to work on them.
