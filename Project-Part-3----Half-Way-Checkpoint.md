@@ -47,13 +47,13 @@ graph TD;
 
 ## Code Documentation
 * [ ] Screen 1 - Create an account
-  * [ ]  Class: UserAccount
   * [ ]  Class: UserAccountActivity
+  * [ ]  Class: UserAccoun
   * [ ]  Class: 
   * [ ]  Class: 
 
-* [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
-  * [ ]  Class: 
+* [ ] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
+  * [ ]  Class: MainMenuActivity
   * [ ]  Class:
   * [ ]  Class: 
   * [ ]  Class: 
@@ -87,8 +87,8 @@ graph TD;
        * [ ]  Class: 
        * [ ]  Class: 
   
-* [x] **Screen 2.3 Map** 
-    * [ ]  MapActivity:
+* [ ] **Screen 2.3 Map** 
+    * [ ]  Class: MapActivity
 
 ## Test Cases - Runnable intent tests for your model and control classes.
 * 
