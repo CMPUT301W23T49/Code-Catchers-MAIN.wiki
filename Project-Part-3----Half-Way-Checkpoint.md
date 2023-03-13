@@ -3,11 +3,11 @@
 * [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
 
   * [x] **Screen 2.1 - Scan QR Code Camera**
-    * [ ] Success screen
+    * [ ] Screen 2.1.1: Sucess
         * [x] Screen - Display Monster catch (Points, picture, name, and tap anywhere to continue)
         * [ ] Screen - Continue ( Geolocation, take a photo, comment )
         * [ ] Screen -  Continue to camera 
-    * [x] Scan Failure
+    * [x] Screen 2.1.2: Scan Failure
       * [x] Screen - Could not scan (Quit to Menu, Retry )
 
   * [ ] **Screen 2.2 - Social Menu**
@@ -30,6 +30,9 @@
 graph TD;
     Screen1-->Screen2;
     Screen2-->Screen2.1;
+    Screen2.1-->Screen2.1.1
+    Screen2.1.1-->Screen-->Screen
+
     Screen2-->Screen2.2;
     Screen2.2-->Screen2.2.1;
     Screen2.2-->Screen2.2.2;
