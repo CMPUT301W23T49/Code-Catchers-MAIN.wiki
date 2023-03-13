@@ -1,5 +1,5 @@
 
-
+_Throughout the project we have been communicating daily on discord chat and video calls_
 
 
 # ◉ Meeting 1: Tue Jan 31 (LAB)
