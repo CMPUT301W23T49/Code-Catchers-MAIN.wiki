@@ -119,7 +119,7 @@ _Runnable intent tests for your model and control classes_
 
   * [ ] **Screen 2.1 - Scan QR Code Camera**
     * [x]  Class: ScannerActivity
-    * [ ]  Class: QROptionsActivity
+    * [x]  Class: QROptionsActivity
     * [x]  Class: HexBinaryConverter
     * [x]  Class: Hashgenerator
     * [ ]  Class: MonsterView
@@ -132,7 +132,7 @@ _Runnable intent tests for your model and control classes_
     
   * [ ] **Screen 2.2 - Social Menu**
     * [x]  Class: SocialMenuActivity
-    * [ ]  Class: SearchUsersActivity
+    * [x]  Class: SearchUsersActivity
     * [x]  Class: LeaderboardsActivity
 
     * [ ] Screen 2.2.1 - Browse by Users Button
