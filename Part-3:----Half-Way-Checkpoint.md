@@ -3,10 +3,15 @@
 * [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
 
   * [x] **Screen 2.1 - Scan QR Code Camera**
-    * [x] Screen 2.1.1: Sucess
+    * [x] Screen 2.1.1: Success
         * [x] Screen - Display Monster catch (Points, picture, name, and tap anywhere to continue)
         * [x] Screen - Continue ( Geolocation, take a photo, comment )
         * [x] Screen -  Continue to camera 
+        * [x] Screen 2.1.1a: QR Options
+            * [x] Screen - Toggle geolocation, toggle photo capture, leave a comment
+        * [x] Screen 2.1.1b: Camera (if photo toggled on)
+            * [x] Screen - Camera
+
     * [x] Screen 2.1.2: Scan Failure
       * [x] Screen - Could not scan (Quit to Menu, Retry )
 
@@ -64,9 +69,9 @@ graph TD;
       * [ ]  Class: ScoreRevealActivity
       * [ ]  Class: Score
 
-    * [ ] Screen 2.1.1a: QR Code Options
-      * [ ]  Class: QROptionsActivity
-      * [ ]  Class: 
+      * [ ] Screen 2.1.1a: QR Code Options
+        * [ ]  Class: QROptionsActivity
+        * [ ]  Class: 
 
     * [ ] Screen 2.1.2: Scan Failure
       * [ ]  Class: 
