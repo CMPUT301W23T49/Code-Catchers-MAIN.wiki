@@ -15,9 +15,7 @@ _Welcome to the CodeCatchers wiki!_
 
 
 ## ◉ Meeting Minutes
-* [Meeting 1: Tues Jan 31, 2023](https://github.com/CMPUT301W23T49/CodeCatchers/wiki/Meeting-1:-Tue-Jan-1)
-* [Meeting 2: Sun Feb 5, 2023](https://github.com/CMPUT301W23T49/CodeCatchers/wiki/Meeting-2:-Sun-Feb-5)
-* [Meeting 3: Tues Feb 7, 2023](https://github.com/CMPUT301W23T49/CodeCatchers/wiki/Meeting-2:-Tue-Feb-7)
+(https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/wiki/Meetings)
 
 
 ## ◉ Project Milestones
