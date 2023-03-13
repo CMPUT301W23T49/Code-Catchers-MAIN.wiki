@@ -47,42 +47,48 @@ graph TD;
 
 ## Code Documentation
 * [ ] Screen 1 - Create an account
-* [ ]  Class: UserAccount
-* [ ]  Class: UserAccountActivity
-* [ ]  Class: 
-* [ ]  Class: 
+  * [ ]  Class: UserAccount
+  * [ ]  Class: UserAccountActivity
+  * [ ]  Class: 
+  * [ ]  Class: 
 
 * [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
-* [ ]  Class: 
-* [ ]  Class:
-* [ ]  Class: 
-* [ ]  Class: 
+  * [ ]  Class: 
+  * [ ]  Class:
+  * [ ]  Class: 
+  * [ ]  Class: 
 
   * [x] **Screen 2.1 - Scan QR Code Camera**
-  * [ ]  Class: 
-  * [ ]  Class: 
-    * [ ] Screen 2.1.1: Sucess
-        * [x] Screen - Display Monster catch (Points, picture, name, and tap anywhere to continue)
-        * [ ] Screen - Continue ( Geolocation, take a photo, comment )
-        * [ ] Screen -  Continue to camera 
+    * [ ]  Class: 
+    * [ ]  Class: 
+
+    * [ ] Screen 2.1.1: Success
+      * [ ]  Class: 
+      * [ ]  Class: 
+
     * [x] Screen 2.1.2: Scan Failure
-      * [x] Screen - Could not scan (Quit to Menu, Retry )
+      * [ ]  Class: 
+      * [ ]  Class: 
+    
 
   * [ ] **Screen 2.2 - Social Menu**
+    * [ ]  Class: 
+    * [ ]  Class: 
+
     * [ ] Screen 2.2.1 - Browse by Users button
-        * [ ] Screen - Browse by user
-        * [ ] Screen - Show best matches
-        * [ ] Screen - User found
-        * [ ] Screen - Clicked monster, show monster, comments
+      * [ ]  Class: 
+      * [ ]  Class: 
+
      * [ ] Screen 2.2.2 - Leaderboards
+       * [ ]  Class: 
+       * [ ]  Class: 
+     
      * [ ] Screen 2.2.3 - My profile
-       * [ ] Screen - User Display
-         * [ ] Screen - Settings ( Username: TEXTBOX, Contact Information: TEXT BOX)
-       * [ ] Screen - Monster display
-
-  * [x] **Screen 2.3 Map** 
-    * [x] Screen - Opens Map with randomized locations
-
+       * [ ]  Class: 
+       * [ ]  Class: 
+  
+* [x] **Screen 2.3 Map** 
+    * [ ]  MapActivity:
 
 ## Test Cases - Runnable intent tests for your model and control classes.
 * 
