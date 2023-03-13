@@ -1,4 +1,4 @@
-## Code Base of Prototype
+## ◉ Code Base of Prototype
 * [x] Screen 1 - Create an account ( User name: TEXTBOX, Contact information: TEXT BOX)
 * [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
 
@@ -45,7 +45,7 @@ graph TD;
     Screen2-->Screen2.3;
 ```
 
-## Code Documentation
+## ◉ Code Documentation
 * [ ] Screen 1 - Create an account
   * [ ]  Class: UserAccountActivity
   * [ ]  Class: UserAccoun
@@ -90,9 +90,19 @@ graph TD;
 * [ ] **Screen 2.3 Map** 
     * [ ]  Class: MapActivity
 
-## Test Cases - Runnable intent tests for your model and control classes.
+## ◉ Test Cases - Runnable intent tests for your model and control classes.
 * 
 * 
 * 
 
-## Object-Oriented Design - UML class diagram
+## ◉ Object-Oriented Design - UML class diagram
+
+## ◉ Product Backlog
+
+## ◉ User Interface Mockups and Storyboards
+
+## ◉ Sprint Planning and Reviews
+
+## ◉
+
+## ◉
