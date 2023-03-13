@@ -198,7 +198,7 @@ Storyboard pdf: [Storyboard.pdf](https://github.com/CMPUT301W23T49/Code-Catchers
 
 
 # ◉ Sprint Planning and Reviews
-* [*] Record of user stories planned for each intermediate week sprint at its start, including who is to work on them.
+* [x] Record of user stories planned for each intermediate week sprint at its start, including who is to work on them.
   ## Mon Feb 13 - Sun Feb 19
     * Josie
       * Implement google maps API
