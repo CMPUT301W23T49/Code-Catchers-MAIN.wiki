@@ -16,7 +16,7 @@ If a QR code is successfully scanned, a success screen is displayed:
 
 After the previous screen the user is presented with three different options, which allows them to opt-out of giving geolocation and photographic data for privacy concerns. The user can also add a comment to their monster. If the user does not opt-in to taking a photo of the QR code/location, they are then returned to the main menu.
 
-![Scan QR Screen 3](https://user-images.githubusercontent.com/73564799/218341190-d7e9312f-997c-4daf-b92a-471a2e689dbd.png)
+![Scan QR Screen 3](https://user-images.githubusercontent.com/97582439/224834555-1db7a330-9bd0-4892-a6f1-11da7eba9815.png)
 
 If the user opts-in to take a photo of the QR code/location, this screen is displayed again, this time saving the image. The user is then returned to the main menu.
 
