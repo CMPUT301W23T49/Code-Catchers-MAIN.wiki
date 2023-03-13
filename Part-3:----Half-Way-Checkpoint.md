@@ -101,7 +101,7 @@ _Javadocs Checklist_
             * [x]  Class: CommentArrayAdapter
             * [x]  Class: ViewMonProfile
   
-* [ ] **Screen 2.3 Map** 
+* [x] **Screen 2.3 Map** 
     * [x]  Class: MapActivity
 
 # ◉ Test Cases
@@ -130,9 +130,9 @@ _Runnable intent tests for your model and control classes_
       * [x]  Class: ScoreRevealActivity
       * [x]  Class: Score
     
-  * [ ] **Screen 2.2 - Social Menu**
+  * [x] **Screen 2.2 - Social Menu**
     * [x]  Class: SocialMenuActivity
-    * [ ]  Class: SearchUsersActivity
+    * [x]  Class: SearchUsersActivity
     * [x]  Class: LeaderboardsActivity
 
     * [ ] Screen 2.2.1 - Browse by Users Button
