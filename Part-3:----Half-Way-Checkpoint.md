@@ -78,16 +78,16 @@ _Javadocs Checklist_
 
 
     
-  * [ ] **Screen 2.2 - Social Menu**
-    * [ ]  Class: SocialMenuActivity
-    * [ ]  Class: SearchUsersActivity
-    * [ ]  Class: LeaderboardsActivity
+  * [x] **Screen 2.2 - Social Menu**
+    * [x]  Class: SocialMenuActivity
+    * [x]  Class: SearchUsersActivity
+    * [x]  Class: LeaderboardsActivity
 
-    * [ ] Screen 2.2.1 - Browse by Users Button
-      * [ ]  Class: SearchUsersActivity
-      * [ ]  Class: UserAcount
-      * [ ]  Class: UserAdapter
-      * [ ]  Class: UserProfileFragment
+    * [x] Screen 2.2.1 - Browse by Users Button
+      * [x]  Class: SearchUsersActivity
+      * [x]  Class: UserAcount
+      * [x]  Class: UserAdapter
+      * [x]  Class: UserProfileFragment
 
      * [x] Screen 2.2.2 - Leaderboards
        * [x]  Class: Leaderboards
@@ -95,7 +95,7 @@ _Javadocs Checklist_
        * [x]  Class: LeaderboardsArrayAdapter
        * [x]  Class: Score
      
-     * [ ] Screen 2.2.3 - My profile
+     * [x] Screen 2.2.3 - My profile
           * [x] Screen 2.2.3x - My monster
             * [x]  Class: Comment
             * [x]  Class: CommentArrayAdapter
