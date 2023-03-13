@@ -62,9 +62,9 @@ _Javadocs Checklist_
     * [ ]  Class: ScannerActivity
     * [ ]  Class: QrActionsActivity
     * [ ]  Class: QROptionsActivity
-    * [ ]  Class: HexBinaryConverter
-    * [ ]  Class: Hashgenerator
-    * [ ]  Class: MonsterView
+    * [x]  Class: HexBinaryConverter
+    * [x]  Class: Hashgenerator
+    * [x]  Class: MonsterView
     * [x]  Class: MonsterFeatures
     * [x]  Class: monster_main
 
@@ -81,7 +81,7 @@ _Javadocs Checklist_
       * [ ]  Class: SearchUsersActivity
       * [ ]  Class: UserAcount
       * [ ]  Class: UserAdapter
-      * [ ]  Class: UserPrfole Fragment
+      * [ ]  Class: UserProfileFragment
 
      * [ ] Screen 2.2.2 - Leaderboards
        * [ ]  Class: Leaderboards
@@ -92,7 +92,7 @@ _Javadocs Checklist_
      * [ ] Screen 2.2.3 - My profile
   
 * [ ] **Screen 2.3 Map** 
-    * [ ]  Class: MapActivity
+    * [x]  Class: MapActivity
 
 # ◉ Test Cases
 _Runnable intent tests for your model and control classes_
