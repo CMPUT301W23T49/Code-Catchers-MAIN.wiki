@@ -89,9 +89,14 @@ _Javadocs Checklist_
        * [ ]  Class: LeaderboardsArrayAdapter
        * [ ]  Class: Score
      
-     * [ ] Screen 2.2.3 - My profile
+     * [ ] Screen 2.2.3.x - My profile
        * [ ]  Class: 
        * [ ]  Class: 
+
+     * [ ] Screen 2.2.3 - My monster
+       * [ ]  Class: ViewMonProfile
+       * [ ]  Class: Comment
+       * [ ]  Class: CommentAdapter
   
 * [ ] **Screen 2.3 Map** 
     * [ ]  Class: MapActivity
