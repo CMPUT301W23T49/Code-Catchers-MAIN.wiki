@@ -37,8 +37,9 @@ graph TD;
 
     Screen2-->Screen2.2;
     Screen2.2-->Screen2.2.1.1-->Screen2.2.1.2-->Screen2.2.1.3;
-    Screen2.2-->Screen2.2.1-->Screen2.2.2-->Screen2.2.3;
-    Screen2.2-->Screen2.2.1-->Screen2.2.2-->Screen2.2.3;
+    Screen2.2-->Screen2.2.2.1
+    Screen2.2-->Screen2.2.3.1-->Screen2.2.3.2
+    Screen2.2.3.1-->Screen2.2.3.1.1
 
     Screen2-->Screen2.3;
 ```
