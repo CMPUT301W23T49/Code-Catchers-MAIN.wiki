@@ -11,10 +11,10 @@
       * [x] Screen - Could not scan (Quit to Menu, Retry )
 
   * [ ] **Screen 2.2 - Social Menu**
-    * [ ] Screen 2.2.1 - Browse by Users
-        * [ ] Screen - Browse by user
-        * [ ] Screen - Show best matches
-        * [ ] Screen - User found
+    * [x] Screen 2.2.1 - Browse by Users
+        * [x] Screen - Browse by user
+        * [x] Screen - Show best matches
+        * [x] Screen - User found
         * [ ] Screen - Clicked monster, show monster, comments
      * [ ] Screen 2.2.2 - Leaderboards
      * [ ] Screen 2.2.3 - My profile
@@ -74,7 +74,7 @@ graph TD;
     * [ ]  Class: SearchUsersActivity
     * [ ]  Class: LeaderboardsActivity
 
-    * [ ] Screen 2.2.1 - Browse by Users
+    * [ ] Screen 2.2.1 - Browse by Users Button
       * [ ]  Class: SearchUsersActivity
       * [ ]  Class: UserAcount
       * [ ]  Class: UserAdapter
