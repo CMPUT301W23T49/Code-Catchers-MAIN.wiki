@@ -101,7 +101,7 @@ _Javadocs Checklist_
             * [x]  Class: CommentArrayAdapter
             * [x]  Class: ViewMonProfile
   
-* [ ] **Screen 2.3 Map** 
+* [x] **Screen 2.3 Map** 
     * [x]  Class: MapActivity
 
 # ◉ Test Cases
@@ -117,7 +117,7 @@ _Runnable intent tests for your model and control classes_
   * [x]  Class: SocialMenuActivity
   * [x]  Class: MapActivity
 
-  * [ ] **Screen 2.1 - Scan QR Code Camera**
+  * [x] **Screen 2.1 - Scan QR Code Camera**
     * [x]  Class: ScannerActivity
     * [x]  Class: QROptionsActivity
     * [x]  Class: HexBinaryConverter
