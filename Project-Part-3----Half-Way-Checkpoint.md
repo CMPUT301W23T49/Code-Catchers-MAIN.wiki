@@ -20,7 +20,7 @@
   * [ ] 3. Map 
     * [x] Opens Map
 
-## [] Code Documentation
+## Code Documentation
 * [] 
 * [] 
 * [] 
