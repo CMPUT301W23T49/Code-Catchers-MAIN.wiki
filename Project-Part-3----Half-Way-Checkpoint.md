@@ -29,12 +29,12 @@
 ```mermaid
 graph TD;
     Screen1-->Screen2;
+
     Screen2-->Screen2.1;
     Screen2.1-->Screen2.1.1
     Screen2.1.1-->Screen2.1.1.1-->Screen2.1.1.2-->Screen2.1.1.3
-    Screen2.1.1-->Screen2.1.1.2
-    Screen2.1.1-->Screen2.1.1.3
-    Screen2.1-->Screen2.1.2
+    Screen2.1-->Screen2.1.2 
+
     Screen2-->Screen2.2;
     Screen2.2-->Screen2.2.1;
     Screen2.2-->Screen2.2.2;
