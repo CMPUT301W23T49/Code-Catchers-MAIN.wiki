@@ -11,7 +11,7 @@
       * [x] Screen - Could not scan (Quit to Menu, Retry )
 
   * [ ] **Screen 2.2 - Social Menu**
-    * [ ] Screen 2.2.1 - Browse by Users button
+    * [ ] Screen 2.2.1 - Browse by Users
         * [ ] Screen - Browse by user
         * [ ] Screen - Show best matches
         * [ ] Screen - User found
@@ -74,7 +74,7 @@ graph TD;
     * [ ]  Class: SearchUsersActivity
     * [ ]  Class: LeaderboardsActivity
 
-    * [ ] Screen 2.2.1 - Browse by Users button
+    * [ ] Screen 2.2.1 - Browse by Users
       * [ ]  Class: SearchUsersActivity
       * [ ]  Class: UserAcount
       * [ ]  Class: UserAdapter
