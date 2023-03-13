@@ -101,9 +101,12 @@ graph TD;
 
 # ◉ Product Backlog
 The table below displays the user stories in descending order of risk level and story points, where the risk level is classified as low, medium, or high, and the story points are measured on a scale from 1 to 13 using the Fibonacci sequence, this was determined based on an average of each member's interpretation of the user stories.
-
-Note: This product backlog is what
-
+## Legend
+| Symbol                     | Meaning                           | 
+|----------------------------|-----------------------------------|
+| :white_check_mark:         | Complete                          |
+| :eight_pointed_black_star: | In progress / or half-implemented | 
+| :x:                        | Incomplete                        | 
 
 |Done| User Story Code |                               User Story Description                               | Risk Level | Story Points |
 |----|-----------------|------------------------------------------------------------------------------------|------------|--------------|
