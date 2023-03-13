@@ -56,7 +56,7 @@ _Javadocs Checklist_
   * [ ]  Class: MainMenuActivity
   * [ ]  Class: ScannerActivity
   * [ ]  Class: SocialMenuActivity
-  * [ ]  Class: MapActivity
+  * [x]  Class: MapActivity
 
   * [ ] **Screen 2.1 - Scan QR Code Camera**
     * [ ]  Class: ScannerActivity
@@ -65,8 +65,8 @@ _Javadocs Checklist_
     * [ ]  Class: HexBinaryConverter
     * [ ]  Class: Hashgenerator
     * [ ]  Class: MonsterView
-    * [ ]  Class: MonsterFeatures
-    * [ ]  Class: monster_main
+    * [x]  Class: MonsterFeatures
+    * [x]  Class: monster_main
 
     * [ ] Screen 2.1.1: Success
       * [ ]  Class: ScoreRevealActivity
