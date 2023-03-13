@@ -90,8 +90,6 @@ _Javadocs Checklist_
        * [ ]  Class: Score
      
      * [ ] Screen 2.2.3 - My profile
-       * [ ]  Class: 
-       * [ ]  Class: 
   
 * [ ] **Screen 2.3 Map** 
     * [ ]  Class: MapActivity
@@ -141,8 +139,7 @@ _Runnable intent tests for your model and control classes_
        * [ ]  Class: Score
      
      * [ ] Screen 2.2.3 - My profile
-       * [ ]  Class: 
-       * [ ]  Class: 
+
   
 * [ ] **Screen 2.3 Map** 
     * [ ]  Class: MapActivity
