@@ -107,9 +107,9 @@ _Javadocs Checklist_
 # ◉ Test Cases
 _Runnable intent tests for your model and control classes_
 ## Checklist
-* [ ] Screen 1 - Create an account
+* [x] Screen 1 - Create an account
   * [x]  Class: UserAccountActivity
-  * [ ]  Class: UserAccount
+  * [x]  Class: UserAccount
 
 * [ ] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
   * [x]  Class: MainMenuActivity
@@ -127,9 +127,9 @@ _Runnable intent tests for your model and control classes_
     * [ ]  Class: MonsterFeatures
     * [ ]  Class: monster_main
 
-    * [ ] Screen 2.1.1: Success
-      * [ ]  Class: ScoreRevealActivity
-      * [ ]  Class: Score
+    * [x] Screen 2.1.1: Success
+      * [x]  Class: ScoreRevealActivity
+      * [x]  Class: Score
     
   * [ ] **Screen 2.2 - Social Menu**
     * [ ]  Class: SocialMenuActivity
@@ -138,7 +138,7 @@ _Runnable intent tests for your model and control classes_
 
     * [ ] Screen 2.2.1 - Browse by Users Button
       * [ ]  Class: SearchUsersActivity
-      * [ ]  Class: UserAcount
+      * [x]  Class: UserAcount
       * [ ]  Class: UserAdapter
       * [ ]  Class: UserPrfole Fragment
 
@@ -146,7 +146,7 @@ _Runnable intent tests for your model and control classes_
        * [ ]  Class: Leaderboards
        * [ ]  Class: LeaderboardsActivity
        * [ ]  Class: LeaderboardsArrayAdapter
-       * [ ]  Class: Score
+       * [x]  Class: Score
      
      * [ ] Screen 2.2.3 - My profile
 
