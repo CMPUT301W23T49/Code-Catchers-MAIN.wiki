@@ -89,14 +89,9 @@ _Javadocs Checklist_
        * [ ]  Class: LeaderboardsArrayAdapter
        * [ ]  Class: Score
      
-     * [ ] Screen 2.2.3.x - My profile
+     * [ ] Screen 2.2.3 - My profile
        * [ ]  Class: 
        * [ ]  Class: 
-
-     * [ ] Screen 2.2.3 - My monster
-       * [ ]  Class: ViewMonProfile
-       * [ ]  Class: Comment
-       * [ ]  Class: CommentAdapter
   
 * [ ] **Screen 2.3 Map** 
     * [ ]  Class: MapActivity
@@ -105,13 +100,13 @@ _Javadocs Checklist_
 _Runnable intent tests for your model and control classes_
 ## Checklist
 * [ ] Screen 1 - Create an account
-  * [ ]  Class: UserAccountActivity
+  * [x]  Class: UserAccountActivity
   * [ ]  Class: UserAccount
 
 * [ ] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
-  * [ ]  Class: MainMenuActivity
+  * [x]  Class: MainMenuActivity
   * [ ]  Class: ScannerActivity
-  * [ ]  Class: SocialMenuActivity
+  * [x]  Class: SocialMenuActivity
   * [ ]  Class: MapActivity
 
   * [ ] **Screen 2.1 - Scan QR Code Camera**
