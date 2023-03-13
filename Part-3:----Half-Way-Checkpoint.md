@@ -51,9 +51,9 @@ graph TD;
 # ◉ Code Documentation
 _Javadocs Checklist_
 
-* [ ] Screen 1 - Create an account
-  * [ ]  Class: UserAccountActivity
-  * [ ]  Class: UserAccount
+* [x] Screen 1 - Create an account
+  * [x]  Class: UserAccountActivity
+  * [x]  Class: UserAccount
 
 * [ ] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
   * [ ]  Class: MainMenuActivity
