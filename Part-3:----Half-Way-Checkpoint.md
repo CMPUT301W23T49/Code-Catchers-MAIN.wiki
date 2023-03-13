@@ -314,9 +314,9 @@ Storyboard pdf: [Storyboard.pdf](https://github.com/CMPUT301W23T49/Code-Catchers
     * Noah Silva
 
        FINALIZING AND MERGING:
-       *Leaderboard activity
-	* Allow user to see a leaderboard that shows all users and their scores, sorted by highest score first
-	* Save geolocation to database after a successful scan, if user opts-in to
+       * Leaderboard activity
+	  * Allow user to see a leaderboard that shows all users and their scores, sorted by highest score first
+	  * Save geolocation to database after a successful scan, if user opts-in to
 
 # ◉ Tool use
 
