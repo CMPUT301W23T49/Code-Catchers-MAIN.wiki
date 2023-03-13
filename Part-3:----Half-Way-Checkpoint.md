@@ -118,8 +118,7 @@ _Runnable intent tests for your model and control classes_
   * [ ]  Class: MapActivity
 
   * [ ] **Screen 2.1 - Scan QR Code Camera**
-    * [ ]  Class: ScannerActivity
-    * [ ]  Class: QrActionsActivity
+    * [x]  Class: ScannerActivity
     * [ ]  Class: QROptionsActivity
     * [ ]  Class: HexBinaryConverter
     * [ ]  Class: Hashgenerator
@@ -139,7 +138,7 @@ _Runnable intent tests for your model and control classes_
     * [ ] Screen 2.2.1 - Browse by Users Button
       * [ ]  Class: SearchUsersActivity
       * [x]  Class: UserAcount
-      * [ ]  Class: UserAdapter
+      * [x]  Class: UserAdapter
       * [ ]  Class: UserPrfole Fragment
 
      * [ ] Screen 2.2.2 - Leaderboards
