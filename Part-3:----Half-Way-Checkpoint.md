@@ -13,17 +13,17 @@
     * [x] Screen 2.1.2: Scan Failure
       * [x] Screen - Could not scan (Quit to Menu, Retry )
 
-  * [ ] **Screen 2.2 - Social Menu**
+  * [x] **Screen 2.2 - Social Menu**
     * [x] Screen 2.2.1 - Browse by Users
         * [x] Screen - Browse by user
         * [x] Screen - Show best matches
         * [x] Screen - User found
-        * [ ] Screen - Clicked monster, show monster, comments
-     * [ ] Screen 2.2.2 - Leaderboards
-     * [ ] Screen 2.2.3 - My profile
-       * [ ] Screen - User Display
-         * [ ] Screen - Settings ( Username: TEXTBOX, Contact Information: TEXT BOX)
-       * [ ] Screen - Monster display
+        * [x] Screen - Clicked monster, show monster, comments
+     * [x] Screen 2.2.2 - Leaderboards
+     * [x] Screen 2.2.3 - My profile
+       * [x] Screen - User Display
+         * [x] Screen - Settings ( Username: TEXTBOX, Contact Information: TEXT BOX)
+       * [x] Screen - Monster display
 
   * [x] **Screen 2.3 Map** 
     * [x] Screen - Opens Map with randomized locations
