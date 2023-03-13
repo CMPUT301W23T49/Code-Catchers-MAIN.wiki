@@ -75,8 +75,10 @@ graph TD;
     * [ ]  Class: LeaderboardsActivity
 
     * [ ] Screen 2.2.1 - Browse by Users button
-      * [ ]  Class: 
-      * [ ]  Class: 
+      * [ ]  Class: SearchUsersActivity
+      * [ ]  Class: UserAcount
+      * [ ]  Class: UserAdapter
+
 
      * [ ] Screen 2.2.2 - Leaderboards
        * [ ]  Class: Leaderboards
