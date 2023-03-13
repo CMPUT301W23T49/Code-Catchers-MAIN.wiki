@@ -106,4 +106,12 @@ graph TD;
 * [ ] Include Below
 
 ## ◉ Sprint Planning and Reviews
-* [ ] Maintain a record of what user stories are planned for each intermediate week sprint at its start, including who is to work on them
+* [ ] Record of user stories planned for each intermediate week sprint at its start, including who is to work on them.
+  * Mon Feb 13 - Sun Feb 19
+    * Josie
+    * Zhashe
+    * 
+  * Mon Feb 20 - Sun Feb 26
+    * Reading break - week off
+  * Mon Feb 27 - Sun Mar 5
+  * Mon Mar 6 - Sun Mar 12
