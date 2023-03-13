@@ -1,16 +1,24 @@
 ## Code Base of Prototype
 * [x] Initial screen - Create an account
 * [x] Second screen - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
+
   * [x] 1. Scan QR Code Camera
     * [ ] Success screen
       * [x] Points
       * [ ] Monster Picture
       * [ ] Monster Name
+      * [ ] Tap anywhere to continue
+        * [ ] Screen ( Geolocation, take photo, comment )
+        * [ ] 
     * [ ] Scan Failure
       * [ ] Quit to Menu
       * [ ] Retry 
-* [] 2. Social
-* [] 3. Map -
+
+  * [ ] 2. Social
+    * [ ] 
+
+  * [ ] 3. Map -
+    * [x] Opens Map
 * [] 
 
 ## [] Code Documentation
