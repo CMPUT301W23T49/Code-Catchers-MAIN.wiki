@@ -57,12 +57,11 @@ _Javadocs Checklist_
 
 * [ ] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
   * [x]  Class: MainMenuActivity
-  * [x]  Class: ScannerActivity
-  * [ ]  Class: SocialMenuActivity
+  * [x]  Class: SocialMenuActivity
   * [x]  Class: MapActivity
 
   * [ ] **Screen 2.1 - Scan QR Code Camera**
-    * [ ]  Class: ScannerActivity
+    * [x]  Class: ScannerActivity
     * [ ]  Class: QrActionsActivity
     * [ ]  Class: QROptionsActivity
     * [x]  Class: HexBinaryConverter
