@@ -5,12 +5,12 @@
 # ◉ Meeting 1: Tue Jan 31 (LAB)
 _Regular lab meeting and TA update_
   ## Attendance
-    * [x] Josie
-    * [x] Zhashe
-    * [x] Mathew
-    * [x] Noah G
-    * [x] Kyle
-    * [x] Noah S
+  * [x] Josie
+  * [x] Zhashe
+  * [x] Mathew
+  * [x] Noah G
+  * [x] Kyle
+  * [x] Noah S
 
 ## Goals
 * [x] Create Github
