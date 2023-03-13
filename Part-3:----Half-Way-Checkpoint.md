@@ -156,7 +156,7 @@ _Runnable intent tests for your model and control classes_
 
 # ◉ Object-Oriented Design
 * [x] UML class diagram
-![Part 3_ UML (4)](https://user-images.githubusercontent.com/58762789/224684392-317f9fa1-11c1-44b1-b98c-1c7f975213cd.png)
+![image](https://user-images.githubusercontent.com/58762789/224839432-8ebd18c7-ce1e-4945-a2fb-c6f450127926.png)
 
 # ◉ Product Backlog
 The table below displays the user stories in descending order of risk level and story points, where the risk level is classified as low, medium, or high, and the story points are measured on a scale from 1 to 13 using the Fibonacci sequence, this was determined based on an average of each member's interpretation of the user stories.
