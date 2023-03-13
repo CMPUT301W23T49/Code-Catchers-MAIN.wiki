@@ -101,7 +101,7 @@ _Javadocs Checklist_
             * [x]  Class: CommentArrayAdapter
             * [x]  Class: ViewMonProfile
   
-* [x] **Screen 2.3 Map** 
+* [ ] **Screen 2.3 Map** 
     * [x]  Class: MapActivity
 
 # ◉ Test Cases
@@ -130,9 +130,9 @@ _Runnable intent tests for your model and control classes_
       * [x]  Class: ScoreRevealActivity
       * [x]  Class: Score
     
-  * [x] **Screen 2.2 - Social Menu**
+  * [ ] **Screen 2.2 - Social Menu**
     * [x]  Class: SocialMenuActivity
-    * [x]  Class: SearchUsersActivity
+    * [ ]  Class: SearchUsersActivity
     * [x]  Class: LeaderboardsActivity
 
     * [ ] Screen 2.2.1 - Browse by Users Button
@@ -204,11 +204,22 @@ The table below displays the user stories in descending order of risk level and 
 * [ ] Record of user stories planned for each intermediate week sprint at its start, including who is to work on them.
   ## Mon Feb 13 - Sun Feb 19
     * Josie
+      * Implement google maps API
+
     * Zhashe
+      * Hamburger fragment
+
     * Mathew
+      * Allow the player to search for specific players by username
+
     * Noah G
+      * See the sum of scores of QR codes that I have scanned.
+
     * Kyle
+      * Camera stuff
+   
     * Noah S
+      * Leaderboards
 
   ## Mon Feb 20 - Sun Feb 26
     * Reading break - week off
