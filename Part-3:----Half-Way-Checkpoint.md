@@ -197,8 +197,11 @@ The table below displays the user stories in descending order of risk level and 
 # ◉ User Interface Mockups and Storyboards
 * [x] Update these diagrams
 * [x] Include Below
+
 [Part 3 UI Mockup](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/wiki/Part-3:-User-Interface-Mockups)
+
 Storyboard pdf: [Storyboard.pdf](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/files/10962013/Group.31.1.pdf)
+
 ![storyboard.png](https://user-images.githubusercontent.com/97582439/224833757-f1a6d423-783b-46cf-82b4-a0aa6cf5a1a6.png)
 
 
