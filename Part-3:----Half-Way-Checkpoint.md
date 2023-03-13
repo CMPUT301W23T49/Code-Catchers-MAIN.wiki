@@ -113,7 +113,7 @@ _Runnable intent tests for your model and control classes_
 
 * [ ] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
   * [x]  Class: MainMenuActivity
-  * [ ]  Class: ScannerActivity
+  * [x]  Class: ScannerActivity
   * [x]  Class: SocialMenuActivity
   * [ ]  Class: MapActivity
 
