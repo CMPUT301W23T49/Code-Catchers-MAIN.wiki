@@ -3,6 +3,7 @@
 * [x] Second screen - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
   * [x] Scan QR Code Camera
   * [ ] Success screen
+    * [ ] Points
   * [ ] Scan Failure
 * [] 2. Social
 * [] 3. Map -
