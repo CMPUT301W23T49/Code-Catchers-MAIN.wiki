@@ -55,15 +55,15 @@ _Javadocs Checklist_
   * [x]  Class: UserAccountActivity
   * [x]  Class: UserAccount
 
-* [ ] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
+* [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
   * [x]  Class: MainMenuActivity
   * [x]  Class: SocialMenuActivity
   * [x]  Class: MapActivity
 
-  * [ ] **Screen 2.1 - Scan QR Code Camera**
+  * [x] **Screen 2.1 - Scan QR Code Camera**
     * [x]  Class: ScannerActivity
-    * [ ]  Class: QrActionsActivity
-    * [ ]  Class: QROptionsActivity
+    * [x]  Class: QrActionsActivity
+    * [x]  Class: QROptionsActivity
     * [x]  Class: HexBinaryConverter
     * [x]  Class: Hashgenerator
     * [x]  Class: MonsterView
