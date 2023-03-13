@@ -5,8 +5,8 @@
   * [x] **Screen 2.1 - Scan QR Code Camera**
     * [ ] Screen 2.1.1: Sucess
         * [x] Screen - Display Monster catch (Points, picture, name, and tap anywhere to continue)
-        * [ ] Screen - Continue ( Geolocation, take a photo, comment )
-        * [ ] Screen -  Continue to camera 
+        * [x] Screen - Continue ( Geolocation, take a photo, comment )
+        * [x] Screen -  Continue to camera 
     * [x] Screen 2.1.2: Scan Failure
       * [x] Screen - Could not scan (Quit to Menu, Retry )
 
