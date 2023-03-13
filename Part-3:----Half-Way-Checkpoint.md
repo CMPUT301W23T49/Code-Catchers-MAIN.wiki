@@ -106,7 +106,7 @@ Note: This product backlog is what
 
 
 |Done| User Story Code |                               User Story Description                               | Risk Level | Story Points |
-|    |  -----------------|------------------------------------------------------------------------------------|------------|--------------|
+|    |-----------------|------------------------------------------------------------------------------------|------------|--------------|
 |    | US 08.02.01     | Enable decline of geolocation recording                                            | High       | 8            |
 |    | US 08.01.01     | Save score without code                                                            | High       | 8            |
 |    | US 07.01.01     | See high scores                                                                    | Medium     | 8            |
