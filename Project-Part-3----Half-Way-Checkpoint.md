@@ -32,7 +32,7 @@ graph TD;
     Screen2-->Screen2.1;
     Screen2.1-->Screen2.1.1
     Screen2.1.1-->Screen-->Screen
-    Screen2.1.1-->Screen
+    Screen2.1-->Screen2.1.2
     Screen2-->Screen2.2;
     Screen2.2-->Screen2.2.1;
     Screen2.2-->Screen2.2.2;
