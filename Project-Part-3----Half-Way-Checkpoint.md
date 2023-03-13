@@ -3,8 +3,12 @@
 * [x] Second screen - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
   * [x] Scan QR Code Camera
   * [ ] Success screen
-    * [ ] Points
+    * [x] Points
+    * [ ] Monster Picture
+    * [ ] Monster Name
   * [ ] Scan Failure
+    * [ ] Quit to Menu
+    * [ ] Retry 
 * [] 2. Social
 * [] 3. Map -
 * [] 
