@@ -37,10 +37,26 @@ _Met online Sunday afternoon to do project planning_
 * [x] Noah S
 
 ## Goals
+* [x] _Met online Sunday afternoon to do project planning_
 * [x] Understand expectations of Project Part 2
 * [x] Create Figma
 
 # ◉ Meeting 3: Tue Feb 5 (LAB)
+## Attendance
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
+
+## Goals
+* [x] Start delegating tasks
+1. Product Backlog and Wiki updating: Josie and Noah
+
+2. UI Mockups & Storyboarding: Zhashe and Noah 2
+
+3. Designing CRC: Mathew and Kyle
 
 # ◉ Meeting 4: Tue Feb 14 (LAB)
 ## Attendance
