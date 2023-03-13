@@ -1,4 +1,4 @@
-## ◉ Code Base of Prototype
+# ◉ Code Base of Prototype
 * [x] Screen 1 - Create an account ( User name: TEXTBOX, Contact information: TEXT BOX)
 * [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
 
@@ -45,7 +45,7 @@ graph TD;
     Screen2-->Screen2.3;
 ```
 
-## ◉ Code Documentation
+# ◉ Code Documentation
 * [ ] Screen 1 - Create an account
   * [ ]  Class: UserAccountActivity
   * [ ]  Class: UserAccoun
@@ -90,24 +90,24 @@ graph TD;
 * [ ] **Screen 2.3 Map** 
     * [ ]  Class: MapActivity
 
-## ◉ Test Cases - Runnable intent tests for your model and control classes.
+# ◉ Test Cases - Runnable intent tests for your model and control classes.
 * 
 * 
 * 
 
-## ◉ Object-Oriented Design
+# ◉ Object-Oriented Design
 * [ ] UML class diagram
 * [ ] Include Below
 
-## ◉ Product Backlog
+# ◉ Product Backlog
 
-## ◉ User Interface Mockups and Storyboards
+# ◉ User Interface Mockups and Storyboards
 * [ ] Update these diagrams
 * [ ] Include Below
 
-## ◉ Sprint Planning and Reviews
+# ◉ Sprint Planning and Reviews
 * [ ] Record of user stories planned for each intermediate week sprint at its start, including who is to work on them.
-  # Mon Feb 13 - Sun Feb 19
+  ## Mon Feb 13 - Sun Feb 19
     * Josie
     * Zhashe
     * Mathew
@@ -115,16 +115,16 @@ graph TD;
     * Kyle
     * Noah S
 
-  * Mon Feb 20 - Sun Feb 26
+  ## Mon Feb 20 - Sun Feb 26
     * Reading break - week off
-  * Mon Feb 27 - Sun Mar 5
+  ## Mon Feb 27 - Sun Mar 5
     * Josie
     * Zhashe
     * Mathew
     * Noah G
     * Kyle
     * Noah S
-  * Mon Mar 6 - Sun Mar 12
+  ## Mon Mar 6 - Sun Mar 12
     * Josie
     * Zhashe
     * Mathew
