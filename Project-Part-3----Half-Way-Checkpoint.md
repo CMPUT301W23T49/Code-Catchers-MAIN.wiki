@@ -1,7 +1,7 @@
 ## Code Base of Prototype
 * [x] Screen 1 - Create an account ( User name: TEXTBOX, Contact information: TEXT BOX)
 * [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
-  ** Scan QR Code Camera **
+  **Scan QR Code Camera**
   * [x] Screen 2.1 - Scan QR Code Camera
     * [ ] Success screen
         * [x] Screen - Display Monster catch (Points, picture, name, and tap anywhere to continue)
