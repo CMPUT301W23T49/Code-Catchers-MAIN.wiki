@@ -113,7 +113,7 @@ The table below displays the user stories in descending order of risk level and 
 |----|-----------------|------------------------------------------------------------------------------------|------------|--------------|
 |:x: | US 08.02.01     | Enable decline of geolocation recording                                            | High       | 8            |
 |:x: | US 08.01.01     | Save score without code                                                            | High       | 8            |
-|:x: | US 07.01.01     | See high scores                                                                    | Medium     | 8            |
+|:eight_pointed_black_star: | US 07.01.01     | See high scores                                                                    | Medium     | 8            |
 |:white_check_mark: | US 02.01.01     | Implement QR code scanning functionality within the app                            | Medium     | 5            |
 |:x: | US 01.07.01     | Display a list of other players and their profiles                                 | Medium     | 5            |
 |:x: | US 05.01.01     | Design a search interface for players                                              | Low        | 3            |
