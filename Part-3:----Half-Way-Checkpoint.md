@@ -93,7 +93,8 @@ graph TD;
 * [ ] **Screen 2.3 Map** 
     * [ ]  Class: MapActivity
 
-# ◉ Test Cases - Runnable intent tests for your model and control classes.
+# ◉ Test Cases
+_Runnable intent tests for your model and control classes_
 * 
 * 
 * 
