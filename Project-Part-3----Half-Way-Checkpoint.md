@@ -47,20 +47,20 @@ graph TD;
 
 ## Code Documentation
 * [ ] Screen 1 - Create an account
-  [ ]  Class: UserAccount
-  [ ]  Class: UserAccountActivity
-  [ ]  Class: 
-  [ ]  Class: 
+* [ ]  Class: UserAccount
+* [ ]  Class: UserAccountActivity
+* [ ]  Class: 
+* [ ]  Class: 
 
 * [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
-  [ ]  Class: 
-  [ ]  Class:
-  [ ]  Class: 
-  [ ]  Class: 
+* [ ]  Class: 
+* [ ]  Class:
+* [ ]  Class: 
+* [ ]  Class: 
 
   * [x] **Screen 2.1 - Scan QR Code Camera**
-    [ ]  Class: 
-    [ ]  Class: 
+  * [ ]  Class: 
+  * [ ]  Class: 
     * [ ] Screen 2.1.1: Sucess
         * [x] Screen - Display Monster catch (Points, picture, name, and tap anywhere to continue)
         * [ ] Screen - Continue ( Geolocation, take a photo, comment )
