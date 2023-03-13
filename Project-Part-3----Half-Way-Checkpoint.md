@@ -10,7 +10,7 @@
     * [x] Scan Failure
       * [x] Screen - Could not scan (Quit to Menu, Retry )
 
-  * [ ]  # Screen 2.2 - Social Menu
+  * [ ] **Screen 2.2 - Social Menu**
     * [ ] Screen 2.2.1 - Browse by Users button
         * [ ] Screen - Browse by user
         * [ ] Screen - Show best matches
@@ -22,9 +22,7 @@
          * [ ] Screen - Settings ( Username: TEXTBOX, Contact Information: TEXT BOX)
        * [ ] Screen - Monster display
 
-
-
-  * [ ] Screen 2.3 Map 
+  * [x] **Screen 2.3 Map** 
     * [x] Screen - Opens Map with randomized locations
 
 ## Code Documentation
