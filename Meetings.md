@@ -1,3 +1,9 @@
+
+
+
+
+# Meeting 1: Tue Jan 31 (LAB)
+
 ## Attendance
 
 * [x] Josie
@@ -17,6 +23,19 @@
 * Make sure to document meeting minutes every meeting from now on
 * Prepare questions for TAs in advance
 
-## Prepared Questions
+# Meeting 2: Sun Feb 5
 
-None
+_Met online Sunday afternoon to do project planning_
+
+## Attendance
+
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
+
+## Goals
+* [x] Understand expectations of Project Part 2
+* [x] Create Figma
