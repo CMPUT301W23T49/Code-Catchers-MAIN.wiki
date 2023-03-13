@@ -46,23 +46,23 @@ graph TD;
 ```
 
 # ◉ Code Documentation
-* [ ] Screen 1 - Create an account
-  * [ ]  Class: UserAccountActivity
-  * [ ]  Class: UserAccount
+* [x] Screen 1 - Create an account
+  * [x]  Class: UserAccountActivity
+  * [x]  Class: UserAccount
 
-* [ ] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
-  * [ ]  Class: MainMenuActivity
-  * [ ]  Class: ScannerActivity
-  * [ ]  Class: SocialMenuActivity
-  * [ ]  Class: MapActivity
+* [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
+  * [x]  Class: MainMenuActivity
+  * [x]  Class: ScannerActivity
+  * [x]  Class: SocialMenuActivity
+  * [x]  Class: MapActivity
 
   * [x] **Screen 2.1 - Scan QR Code Camera**
-    * [ ]  Class: ScannerActivity
+    * [x]  Class: ScannerActivity
     * [ ]  Class: 
 
-    * [ ] Screen 2.1.1: Success
-      * [ ]  Class: ScoreRevealActivity
-      * [ ]  Class: Score
+    * [x] Screen 2.1.1: Success
+      * [x]  Class: ScoreRevealActivity
+      * [x]  Class: Score
 
     * [x] Screen 2.1.2: Scan Failure
       * [ ]  Class: 
