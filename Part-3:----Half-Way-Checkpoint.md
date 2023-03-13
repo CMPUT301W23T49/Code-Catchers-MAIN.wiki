@@ -111,48 +111,36 @@ _Runnable intent tests for your model and control classes_
   * [x]  Class: UserAccountActivity
   * [x]  Class: UserAccount
 
-* [ ] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
+* [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
   * [x]  Class: MainMenuActivity
   * [x]  Class: ScannerActivity
   * [x]  Class: SocialMenuActivity
-  * [ ]  Class: MapActivity
+  * [x]  Class: MapActivity
 
   * [ ] **Screen 2.1 - Scan QR Code Camera**
     * [x]  Class: ScannerActivity
     * [x]  Class: QROptionsActivity
     * [x]  Class: HexBinaryConverter
     * [x]  Class: Hashgenerator
-    * [ ]  Class: MonsterView
-    * [ ]  Class: MonsterFeatures
-    * [ ]  Class: monster_main
 
     * [x] Screen 2.1.1: Success
       * [x]  Class: ScoreRevealActivity
       * [x]  Class: Score
     
-  * [ ] **Screen 2.2 - Social Menu**
+  * [x] **Screen 2.2 - Social Menu**
     * [x]  Class: SocialMenuActivity
     * [x]  Class: SearchUsersActivity
     * [x]  Class: LeaderboardsActivity
 
-    * [ ] Screen 2.2.1 - Browse by Users Button
+    * [x] Screen 2.2.1 - Browse by Users Button
       * [x]  Class: SearchUsersActivity
       * [x]  Class: UserAcount
       * [x]  Class: UserAdapter
-      * [ ]  Class: UserProfile Fragment
 
-     * [ ] Screen 2.2.2 - Leaderboards
-       * [ ]  Class: Leaderboards
-       * [ ]  Class: LeaderboardsActivity
-       * [ ]  Class: LeaderboardsArrayAdapter
+     * [x] Screen 2.2.2 - Leaderboards
+       * [x]  Class: Leaderboards
        * [x]  Class: Score
-     
-     * [ ] Screen 2.2.3 - My profile
-
-  
-* [ ] **Screen 2.3 Map** 
-    * [ ]  Class: MapActivity
-
+   
 
 # ◉ Object-Oriented Design
 * [x] UML class diagram
