@@ -46,6 +46,7 @@ graph TD;
 ```
 
 # ◉ Code Documentation
+_Javadocs Checklist_
 
 * [ ] Screen 1 - Create an account
   * [ ]  Class: UserAccountActivity
