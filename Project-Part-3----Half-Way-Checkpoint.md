@@ -15,7 +15,7 @@
       * [x] Retry 
 
   * [ ] 2. Social
-    * [ ] 
+
 
   * [ ] 3. Map -
     * [x] Opens Map
