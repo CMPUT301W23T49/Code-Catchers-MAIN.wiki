@@ -73,7 +73,8 @@ _Javadocs Checklist_
     * [x] Screen 2.1.1: Success
       * [x]  Class: ScoreRevealActivity
       * [x]  Class: Score
-      * [x]  Screen 2.1.1a: QR options
+      * [x]  Screen
+            * 2.1.1a: QR options
             * [x]  Class: QROptionsActivity
 
 
