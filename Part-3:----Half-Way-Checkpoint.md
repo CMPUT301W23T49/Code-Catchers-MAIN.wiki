@@ -95,9 +95,7 @@ graph TD;
 
 # ◉ Test Cases
 _Runnable intent tests for your model and control classes_
-* 
-* 
-* 
+
 
 # ◉ Object-Oriented Design
 * [x] UML class diagram
