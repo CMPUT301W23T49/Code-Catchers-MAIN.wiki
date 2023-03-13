@@ -28,8 +28,8 @@
 
 ```mermaid
 graph TD;
-    Screen 1-->B;
-    Screen 1-->C;
+    Screen1-->B;
+    Screen1-->C;
     B-->D;
     C-->D;
 ```
