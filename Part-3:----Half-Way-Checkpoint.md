@@ -3,15 +3,10 @@
 * [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
 
   * [x] **Screen 2.1 - Scan QR Code Camera**
-    * [x] Screen 2.1.1: Success
+    * [x] Screen 2.1.1: Sucess
         * [x] Screen - Display Monster catch (Points, picture, name, and tap anywhere to continue)
         * [x] Screen - Continue ( Geolocation, take a photo, comment )
         * [x] Screen -  Continue to camera 
-        * [x] Screen 2.1.1a: QR Options
-            * [x] Screen - Toggle geolocation, toggle photo capture, leave a comment
-        * [x] Screen 2.1.1b: Camera (if photo toggled on)
-            * [x] Screen - Camera
-
     * [x] Screen 2.1.2: Scan Failure
       * [x] Screen - Could not scan (Quit to Menu, Retry )
 
@@ -51,6 +46,7 @@ graph TD;
 ```
 
 # ◉ Code Documentation
+
 * [ ] Screen 1 - Create an account
   * [ ]  Class: UserAccountActivity
   * [ ]  Class: UserAccount
@@ -63,21 +59,18 @@ graph TD;
 
   * [ ] **Screen 2.1 - Scan QR Code Camera**
     * [ ]  Class: ScannerActivity
-    * [ ]  Class: 
+    * [ ]  Class: QrActionsActivity
+    * [ ]  Class: QROptionsActivity
+    * [ ]  Class: HexBinaryConverter
+    * [ ]  Class: Hashgenerator
+    * [ ]  Class: MonsterView
+    * [ ]  Class: MonsterFeatures
+    * [ ]  Class: monster_main
 
     * [ ] Screen 2.1.1: Success
       * [ ]  Class: ScoreRevealActivity
       * [ ]  Class: Score
-
-      * [ ] Screen 2.1.1a: QR Code Options
-        * [ ]  Class: QROptionsActivity
-        * [ ]  Class: 
-
-    * [ ] Screen 2.1.2: Scan Failure
-      * [ ]  Class: 
-      * [ ]  Class: 
     
-
   * [ ] **Screen 2.2 - Social Menu**
     * [ ]  Class: SocialMenuActivity
     * [ ]  Class: SearchUsersActivity
@@ -87,7 +80,7 @@ graph TD;
       * [ ]  Class: SearchUsersActivity
       * [ ]  Class: UserAcount
       * [ ]  Class: UserAdapter
-
+      * [ ]  Class: UserPrfole Fragment
 
      * [ ] Screen 2.2.2 - Leaderboards
        * [ ]  Class: Leaderboards
@@ -104,6 +97,54 @@ graph TD;
 
 # ◉ Test Cases
 _Runnable intent tests for your model and control classes_
+## Checklist
+* [ ] Screen 1 - Create an account
+  * [ ]  Class: UserAccountActivity
+  * [ ]  Class: UserAccount
+
+* [ ] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
+  * [ ]  Class: MainMenuActivity
+  * [ ]  Class: ScannerActivity
+  * [ ]  Class: SocialMenuActivity
+  * [ ]  Class: MapActivity
+
+  * [ ] **Screen 2.1 - Scan QR Code Camera**
+    * [ ]  Class: ScannerActivity
+    * [ ]  Class: QrActionsActivity
+    * [ ]  Class: QROptionsActivity
+    * [ ]  Class: HexBinaryConverter
+    * [ ]  Class: Hashgenerator
+    * [ ]  Class: MonsterView
+    * [ ]  Class: MonsterFeatures
+    * [ ]  Class: monster_main
+
+    * [ ] Screen 2.1.1: Success
+      * [ ]  Class: ScoreRevealActivity
+      * [ ]  Class: Score
+    
+  * [ ] **Screen 2.2 - Social Menu**
+    * [ ]  Class: SocialMenuActivity
+    * [ ]  Class: SearchUsersActivity
+    * [ ]  Class: LeaderboardsActivity
+
+    * [ ] Screen 2.2.1 - Browse by Users Button
+      * [ ]  Class: SearchUsersActivity
+      * [ ]  Class: UserAcount
+      * [ ]  Class: UserAdapter
+      * [ ]  Class: UserPrfole Fragment
+
+     * [ ] Screen 2.2.2 - Leaderboards
+       * [ ]  Class: Leaderboards
+       * [ ]  Class: LeaderboardsActivity
+       * [ ]  Class: LeaderboardsArrayAdapter
+       * [ ]  Class: Score
+     
+     * [ ] Screen 2.2.3 - My profile
+       * [ ]  Class: 
+       * [ ]  Class: 
+  
+* [ ] **Screen 2.3 Map** 
+    * [ ]  Class: MapActivity
 
 
 # ◉ Object-Oriented Design
