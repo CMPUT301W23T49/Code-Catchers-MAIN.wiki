@@ -230,6 +230,7 @@ _Met online Sunday 12 pm - 3 am (13 hrs) to finish part 3 expectations_
 * [X] FIX: Merge conflicts
 
 # ◉ Meeting 12: Mon Mar 13
+_Met online Monday 8am - 4pm (8 hrs)_
 ## Attendance
 * [x] Josie
 * [x] Zhashe
