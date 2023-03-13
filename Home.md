@@ -15,7 +15,7 @@ _Welcome to the CodeCatchers wiki!_
 
 
 ## ◉ Meeting Minutes
-(https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/wiki/Meetings)
+[Weekly meetings link](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/wiki/Meetings)
 
 
 
