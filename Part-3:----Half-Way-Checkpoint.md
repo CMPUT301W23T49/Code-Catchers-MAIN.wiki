@@ -313,3 +313,11 @@ Storyboard pdf: [Storyboard.pdf](https://github.com/CMPUT301W23T49/Code-Catchers
           * View the total number of QR codes
           * Remove QR codes from the account
           * Add a new QR code
+
+# ◉ Tool use
+
+- Github: Created branches based off application feature
+- Discord: Once a day we would check in, and regularly communicate troubleshooting
+- Google doc: Kept track of tasking and copied to GitHub
+- Figma: Story Board and Mockups UI
+- Lucid chart: UML design
