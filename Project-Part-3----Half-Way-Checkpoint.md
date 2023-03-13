@@ -17,7 +17,7 @@
   * [ ] 2. Social
 
 
-  * [ ] 3. Map -
+  * [ ] 3. Map 
     * [x] Opens Map
 
 ## [] Code Documentation
