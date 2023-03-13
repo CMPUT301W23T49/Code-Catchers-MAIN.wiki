@@ -227,29 +227,35 @@ The table below displays the user stories in descending order of risk level and 
     * Josie 
        * Map with randomized location symbols
        
-       START:
-       * Monster generator (visual representation of a QR code)
-       * Monster name generator (QR codes to have a unique human-readable name)
-       * Hash generator and converter to firebase
+         START:
+         * Monster generator (visual representation of a QR code)
+         * Monster name generator (QR codes to have a unique human-readable name)
+         * Hash generator and converter to firebase
       
     * Zhashe
        * Hamburger fragment
        
-        START:
-       * Remove QR codes from my account.
-       * Implement a device-based authentication system for players.
+          START:
+         * Remove QR codes from my account.
+         * Implement a device-based authentication system for players.
 
     * Mathew
        * Implement the ability to search for players by username in the socials tab
-       * Allow the player to search for specific players by username
-       * Browse QR codes that other players have scanned.
+
+         START:
+         * Allow the player to search for specific players by username
+         * Browse QR codes that other players have scanned.
  
     * Noah E
        * see the sum of scores of QR codes that I have scanned.
-       * Display player usernames with high scores
+         
+         START:
+         * Display player usernames with high scores
 
     * Kyle
       * Camera stuff
+      
+         START:   
          * Converting Images to a lower resolution
          * Browse by QR codes
          * View the total number of QR codes
@@ -258,26 +264,31 @@ The table below displays the user stories in descending order of risk level and 
 
   ## Mon Mar 6 - Sun Mar 12
      * Josie 
+       FINALIZING AND MERGING:
        * Map with randomized location symbols
        * Monster generator (visual representation of a QR code)
        * Monster name generator (QR codes to have a unique human-readable name)
        * Hash generator and converter to firebase
       
     * Zhashe
+       FINALIZING AND MERGING:
        * Implement a device-based authentication system for players.
        * Hamburger fragment
        * Remove QR codes from my account.
 
     * Mathew
+       FINALIZING AND MERGING:
        * Implement the ability to search for players by username in the socials tab
        * Allow the player to search for specific players by username
        * Browse QR codes that other players have scanned.
  
     * Noah E
-      * see the sum of scores of QR codes that I have scanned.
+      FINALIZING AND MERGING:
+      * See the sum of scores of QR codes that I have scanned.
       * Display player usernames with high scores
 
     * Kyle
+       FINALIZING AND MERGING:
        * Camera stuff
           * Converting Images to a lower resolution
           * Browse by QR codes
