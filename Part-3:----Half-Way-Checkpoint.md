@@ -131,15 +131,15 @@ _Runnable intent tests for your model and control classes_
       * [x]  Class: Score
     
   * [ ] **Screen 2.2 - Social Menu**
-    * [ ]  Class: SocialMenuActivity
+    * [x]  Class: SocialMenuActivity
     * [ ]  Class: SearchUsersActivity
-    * [ ]  Class: LeaderboardsActivity
+    * [x]  Class: LeaderboardsActivity
 
     * [ ] Screen 2.2.1 - Browse by Users Button
-      * [ ]  Class: SearchUsersActivity
+      * [x]  Class: SearchUsersActivity
       * [x]  Class: UserAcount
       * [x]  Class: UserAdapter
-      * [ ]  Class: UserPrfole Fragment
+      * [ ]  Class: UserProfile Fragment
 
      * [ ] Screen 2.2.2 - Leaderboards
        * [ ]  Class: Leaderboards
