@@ -100,8 +100,7 @@ graph TD;
 
 # ◉ Object-Oriented Design
 * [x] UML class diagram
-* [x] Include Below
-![image](https://user-images.githubusercontent.com/58762789/224672863-928e12fe-b0bf-46aa-ba05-e4d07fb3ee49.png)
+![Part 3_ UML (4)](https://user-images.githubusercontent.com/58762789/224684392-317f9fa1-11c1-44b1-b98c-1c7f975213cd.png)
 
 # ◉ Product Backlog
 The table below displays the user stories in descending order of risk level and story points, where the risk level is classified as low, medium, or high, and the story points are measured on a scale from 1 to 13 using the Fibonacci sequence, this was determined based on an average of each member's interpretation of the user stories.
