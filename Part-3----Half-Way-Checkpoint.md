@@ -95,14 +95,15 @@ graph TD;
 * 
 * 
 
-## ◉ Object-Oriented Design - UML class diagram
+## ◉ Object-Oriented Design
+* [ ] UML class diagram
+* [ ] Include Below
 
 ## ◉ Product Backlog
 
 ## ◉ User Interface Mockups and Storyboards
+* [ ] Update these diagrams
+* [ ] Include Below
 
 ## ◉ Sprint Planning and Reviews
-
-## ◉
-
-## ◉
+* [ ] Maintain a record of what user stories are planned for each intermediate week sprint at its start, including who is to work on them
