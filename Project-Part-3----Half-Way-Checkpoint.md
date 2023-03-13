@@ -7,35 +7,17 @@
 
   * [x] 1. Scan QR Code Camera
     * [ ] Success screen
-      * [x] Points
-      * [ ] Monster Picture
-      * [ ] Monster Name
-      * [ ] Tap anywhere to continue
-        * [ ] Screen ( Geolocation, take a photo, comment )
-        * [ ] Continue to the main menu after the photo taken
+        * [x] Screen - Display Monster catch (Points, picture, name, and tap anywhere to continue)
+        * [ ] Screen - Continue ( Geolocation, take a photo, comment )
+        * [ ] Screen -  Continue to camera 
     * [x] Scan Failure
-      * [x] Quit to Menu
-      * [x] Retry 
+      * [x] Screen - Could not scan (Quit to Menu, Retry )
 
   * [ ] 2. Social Menu
     * [ ] Browse by Users button
       * [ ] Screen - Browse by user
-        * [ ] Button - Back
-        * [ ] Button - Hamburger
-        * [ ] Show -  Search bar
-
       * [ ] Screen - Show best matches
-        * [ ] Button - Back
-        * [ ] Button - Hamburger
-
       * [ ] Screen - User found
-        * [ ] Button - Back
-        * [ ] Button - Hamburger
-        * [ ] Show -  User Name
-        * [ ] Show -  Score
-        * [ ] Show - # of monsters
-        * [ ] Show -  Social handle
-
       * [ ] Screen - Clicked monster, show monster, comments
 
 
