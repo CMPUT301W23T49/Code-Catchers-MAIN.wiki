@@ -1,0 +1,164 @@
+# ◉ Code Base of Prototype
+* [x] Screen 1 - Create an account ( User name: TEXTBOX, Contact information: TEXT BOX)
+* [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
+
+  * [x] **Screen 2.1 - Scan QR Code Camera**
+    * [ ] Screen 2.1.1: Sucess
+        * [x] Screen - Display Monster catch (Points, picture, name, and tap anywhere to continue)
+        * [ ] Screen - Continue ( Geolocation, take a photo, comment )
+        * [ ] Screen -  Continue to camera 
+    * [x] Screen 2.1.2: Scan Failure
+      * [x] Screen - Could not scan (Quit to Menu, Retry )
+
+  * [ ] **Screen 2.2 - Social Menu**
+    * [ ] Screen 2.2.1 - Browse by Users button
+        * [ ] Screen - Browse by user
+        * [ ] Screen - Show best matches
+        * [ ] Screen - User found
+        * [ ] Screen - Clicked monster, show monster, comments
+     * [ ] Screen 2.2.2 - Leaderboards
+     * [ ] Screen 2.2.3 - My profile
+       * [ ] Screen - User Display
+         * [ ] Screen - Settings ( Username: TEXTBOX, Contact Information: TEXT BOX)
+       * [ ] Screen - Monster display
+
+  * [x] **Screen 2.3 Map** 
+    * [x] Screen - Opens Map with randomized locations
+
+
+```mermaid
+graph TD;
+    Screen1-->Screen2;
+
+    Screen2-->Screen2.1;
+    Screen2.1-->Screen2.1.1;
+    Screen2.1.1-->Screen2.1.1.a-->Screen2.1.1.b-->Screen2.1.1.c;
+    Screen2.1-->Screen2.1.2;
+
+    Screen2-->Screen2.2;
+    Screen2.2-->Screen2.2.1.a-->Screen2.2.1.b-->Screen2.2.1.c;
+    Screen2.2-->Screen2.2.2;
+    Screen2.2-->Screen2.2.3;
+    Screen2.2.3-->Screen2.2.3.x;
+    Screen2.2.3-->Screen2.2.3.y;
+
+    Screen2-->Screen2.3;
+```
+
+# ◉ Code Documentation
+* [ ] Screen 1 - Create an account
+  * [ ]  Class: UserAccountActivity
+  * [ ]  Class: UserAccoun
+  * [ ]  Class: 
+  * [ ]  Class: 
+
+* [ ] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
+  * [ ]  Class: MainMenuActivity
+  * [ ]  Class:
+  * [ ]  Class: 
+  * [ ]  Class: 
+
+  * [x] **Screen 2.1 - Scan QR Code Camera**
+    * [ ]  Class: 
+    * [ ]  Class: 
+
+    * [ ] Screen 2.1.1: Success
+      * [ ]  Class: 
+      * [ ]  Class: 
+
+    * [x] Screen 2.1.2: Scan Failure
+      * [ ]  Class: 
+      * [ ]  Class: 
+    
+
+  * [ ] **Screen 2.2 - Social Menu**
+    * [ ]  Class: 
+    * [ ]  Class: 
+
+    * [ ] Screen 2.2.1 - Browse by Users button
+      * [ ]  Class: 
+      * [ ]  Class: 
+
+     * [ ] Screen 2.2.2 - Leaderboards
+       * [ ]  Class: 
+       * [ ]  Class: 
+     
+     * [ ] Screen 2.2.3 - My profile
+       * [ ]  Class: 
+       * [ ]  Class: 
+  
+* [ ] **Screen 2.3 Map** 
+    * [ ]  Class: MapActivity
+
+# ◉ Test Cases - Runnable intent tests for your model and control classes.
+* 
+* 
+* 
+
+# ◉ Object-Oriented Design
+* [ ] UML class diagram
+* [ ] Include Below
+
+# ◉ Product Backlog
+The table below displays the user stories in descending order of risk level and story points, where the risk level is classified as low, medium, or high, and the story points are measured on a scale from 1 to 13 using the Fibonacci sequence, this was determined based on an average of each member's interpretation of the user stories.
+
+Note: This product backlog is what
+
+
+|Done| User Story Code |                               User Story Description                               | Risk Level | Story Points |
+|    |  -----------------|------------------------------------------------------------------------------------|------------|--------------|
+|    | US 08.02.01     | Enable decline of geolocation recording                                            | High       | 8            |
+|    | US 08.01.01     | Save score without code                                                            | High       | 8            |
+|    | US 07.01.01     | See high scores                                                                    | Medium     | 8            |
+|    | US 02.01.01     | Implement QR code scanning functionality within the app                            | Medium     | 5            |
+|    | US 01.07.01     | Display a list of other players and their profiles                                 | Medium     | 5            |
+|    | US 05.01.01     | Design a search interface for players                                              | Low        | 3            |
+|    | US 05.02.01     | Design a search interface for nearby QR codes                                      | Low        | 3            |
+|    | US 06.01.01     | Design a map interface for displaying geo-location of nearby QR codes              | Low        | 3            |
+|    | US 02.06.01     | Create a visual representation algorithm that generates a unique image for each QR | Low        | 3            |
+|    | US 02.05.01     | Create a system to assign human-readable names to                                  | Low        | 3            |
+|    | US 04.02.01     | Create alternative methods of player authentication                                | Low        | 3            |
+|    | US 02.02.01     | Implement a comment section for each QR code scan                                  | Low        | 2            |
+|    | US 02.03.01     | Implement a public database of QR code scans made by other players                 | Low        | 2            |
+|    | US 02.04.01     | Implement a system to track QR codes scanned by other players                      | Low        | 2            |
+|    | US 07.02.01     | Highest scoring unique QR code                                                     | Low        | 2            |
+|    | US 09.01.01     | Converting Images to lower resolution                                              | Low        | 2            |
+|    | US 01.05.01     | View sum of scores                                                                 | Low        | 2            |
+|    | US 01.04.01     | View highest and lowest scores                                                     | Low        | 2            |
+|    | US 01.06.01     | View the total number of QR codes                                                  | Low        | 2            |
+|    | US 04.01.01     | Create a player profile page for each player                                       | Low        | 2            |
+|    | US 01.03.01     | Remove QR codes from account                                                       | Low        | 1            |
+|    | US 01.01.01     | Add new QR code                                                                    | Low        | 1            |
+|    | US 01.02.01     | View QR codes added to account                                                     | Low        | 1            |
+
+
+# ◉ User Interface Mockups and Storyboards
+* [ ] Update these diagrams
+* [ ] Include Below
+
+# ◉ Sprint Planning and Reviews
+* [ ] Record of user stories planned for each intermediate week sprint at its start, including who is to work on them.
+  ## Mon Feb 13 - Sun Feb 19
+    * Josie
+    * Zhashe
+    * Mathew
+    * Noah G
+    * Kyle
+    * Noah S
+
+  ## Mon Feb 20 - Sun Feb 26
+    * Reading break - week off
+  ## Mon Feb 27 - Sun Mar 5
+    * Josie
+    * Zhashe
+    * Mathew
+    * Noah G
+    * Kyle
+    * Noah S
+  ## Mon Mar 6 - Sun Mar 12
+    * Josie
+    * Zhashe
+    * Mathew
+    * Noah G
+    * Kyle
+    * Noah S
