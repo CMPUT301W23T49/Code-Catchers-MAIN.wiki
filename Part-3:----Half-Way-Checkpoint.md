@@ -48,23 +48,21 @@ graph TD;
 # ◉ Code Documentation
 * [ ] Screen 1 - Create an account
   * [ ]  Class: UserAccountActivity
-  * [ ]  Class: UserAccoun
-  * [ ]  Class: 
-  * [ ]  Class: 
+  * [ ]  Class: UserAccount
 
 * [ ] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
   * [ ]  Class: MainMenuActivity
-  * [ ]  Class:
-  * [ ]  Class: 
-  * [ ]  Class: 
+  * [ ]  Class: ScannerActivity
+  * [ ]  Class: SocialMenuActivity
+  * [ ]  Class: MapActivity
 
   * [x] **Screen 2.1 - Scan QR Code Camera**
-    * [ ]  Class: 
+    * [ ]  Class: ScannerActivity
     * [ ]  Class: 
 
     * [ ] Screen 2.1.1: Success
-      * [ ]  Class: 
-      * [ ]  Class: 
+      * [ ]  Class: ScoreRevealActivity
+      * [ ]  Class: Score
 
     * [x] Screen 2.1.2: Scan Failure
       * [ ]  Class: 
