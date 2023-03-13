@@ -81,6 +81,7 @@ _Regular lab meeting and TA update_
 * [x] Update members with progress
 * [x] Make goals for the next meeting
 
+
 # ◉ Meeting 6: Fri Mar 3
 _Regular lab meeting and TA update_
 ## Attendance
@@ -92,25 +93,26 @@ _Regular lab meeting and TA update_
 * [x] Noah S
 
 ## Goals
+- Josie
+  - Map
+
+- Zhashe
+  - Hamburger fragment
+
+- Mathew
+  - Allow the player to search for specific players by username
+
+- Kyle
+  - Camera stuff
+
+- Noah E
+  - See the sum of scores of QR codes that I have scanned.
 
 
-# ◉ Meeting 7: Tues Mar 4 (LAB)
-_Regular lab meeting and TA update_
-## Attendance
+- Noah S
+  - Leaderboards  
 
-* [x] Josie
-* [x] Zhashe
-* [x] Mathew
-* [x] Noah G
-* [x] Kyle
-* [x] Noah S
-
-## Goals
-* [x] Update TA with progress
-* [x] Update members with progress
-* [x] Make goals for the next meeting
-
-# ◉ Meeting 10: Fri Mar 3
+# ◉ Meeting 7: Fri Mar 3
 _Met online Friday 5-7 (3 hrs) and delegated next tasks for the week_
 ## Attendance
 * [x] Josie
@@ -159,10 +161,23 @@ _Met online Friday 5-7 (3 hrs) and delegated next tasks for the week_
   - Display player usernames with high scores
   - Lowest scoring QR codes.
 
+# ◉ Meeting 8: Tues Mar 4 (LAB)
+_Regular lab meeting and TA update_
+## Attendance
 
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
 
+## Goals
+* [x] Update TA with progress
+* [x] Update members with progress
+* [x] Make goals for the next meeting
 
-# ◉ Meeting 8: Tues Mar 7 (LAB)
+# ◉ Meeting 9: Tues Mar 7 (LAB)
 _Regular lab meeting and TA update_
 ## Attendance
 * [x] Josie
@@ -177,22 +192,8 @@ _Regular lab meeting and TA update_
 * [x] Update members with progress
 * [x] Make goals for the next meeting
 
-# ◉ Meeting 9: Tue Mar 9 (LAB)
-_Regular lab meeting and TA update_
-## Attendance
-* [x] Josie
-* [x] Zhashe
-* [x] Mathew
-* [x] Noah G
-* [x] Kyle
-* [x] Noah S
 
-## Goals
-* [x] Update TA with progress
-* [x] Update members with progress
-* [x] Make goals for the next meeting
-
-# ◉ Meeting 11: Sat Mar 11
+# ◉ Meeting 10: Sat Mar 11
 _Met online Sunday 12 pm - 3 am (13 hrs) work on merges and loose ends_
 ## Attendance
 * [x] Josie
@@ -208,7 +209,7 @@ _Met online Sunday 12 pm - 3 am (13 hrs) work on merges and loose ends_
 * [x] Update code
 * [x] Finish up loose code ends
 
-# ◉ Meeting 12: Sun Mar 12
+# ◉ Meeting 11: Sun Mar 12
 _Met online Sunday 12 pm - 3 am (13 hrs) to finish part 3 expectations_
 ## Attendance
 * [x] Josie
