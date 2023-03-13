@@ -52,14 +52,14 @@ _Worth: 8%_
 _Worth: 12%_
 * [ ] Due: Mon, March 13, 2023
 - [Deliverables](https://github.com/CMPUT301W23T49/Code-Catchers-MAIN/wiki/Part-3:----Half-Way-Checkpoint)
-- Code Base of Prototype
-- Code Documentation
-- Test Cases
-- Object-Oriented Design
-- Product Backlog
-- User Interface Mockups and Storyboard Sequences
-- Sprint Planning and Reviews
-- Tool use
+  - Code Base of Prototype
+  - Code Documentation
+  - Test Cases
+  - Object-Oriented Design
+  - Product Backlog
+  - User Interface Mockups and Storyboard Sequences
+  - Sprint Planning and Reviews
+  - Tool use
 
 ```diff
 + Project Part 4 -- Final Checkpoint (Worth: 20%)
