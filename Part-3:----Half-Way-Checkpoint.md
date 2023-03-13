@@ -63,7 +63,6 @@ _Javadocs Checklist_
 
   * [x] **Screen 2.1 - Scan QR Code Camera**
     * [x]  Class: ScannerActivity
-    * [x]  Class: QrActionsActivity
     * [x]  Class: QROptionsActivity
     * [x]  Class: HexBinaryConverter
     * [x]  Class: Hashgenerator
