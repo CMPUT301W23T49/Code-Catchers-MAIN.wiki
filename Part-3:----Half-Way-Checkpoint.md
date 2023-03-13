@@ -70,9 +70,9 @@ _Javadocs Checklist_
     * [x]  Class: MonsterFeatures
     * [x]  Class: monster_main
 
-    * [ ] Screen 2.1.1: Success
-      * [ ]  Class: ScoreRevealActivity
-      * [ ]  Class: Score
+    * [x] Screen 2.1.1: Success
+      * [x]  Class: ScoreRevealActivity
+      * [x]  Class: Score
       * [x]  Screen 2.1.1a: QR options
             * [x]  Class: QROptionsActivity
 
