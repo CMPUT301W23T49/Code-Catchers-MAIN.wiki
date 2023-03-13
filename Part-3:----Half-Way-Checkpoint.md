@@ -3,12 +3,12 @@
 * [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
 
   * [x] **Screen 2.1 - Scan QR Code Camera**
-    * [x] Screen 2.1.1: Success
+     * [x] Screen 2.1.1: Success
         * [x] Screen - Display Monster catch (Points, picture, name, and tap anywhere to continue)
         
-          * [x] Screen 2.1.1a: QR options appear
-            * [x] Screen - Toggle geolocation, photo-taking. User can add their comment.
-            * [x] Screen -  Continue to camera (if photo-taking toggled)
+           * [x] Screen 2.1.1a: QR options appear
+             * [x] Screen - Toggle geolocation, photo-taking. User can add their comment.
+             * [x] Screen -  Continue to camera (if photo-taking toggled)
 
 
     * [x] Screen 2.1.2: Scan Failure
