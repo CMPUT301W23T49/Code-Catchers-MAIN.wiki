@@ -56,8 +56,8 @@ _Javadocs Checklist_
   * [x]  Class: UserAccount
 
 * [ ] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
-  * [ ]  Class: MainMenuActivity
-  * [ ]  Class: ScannerActivity
+  * [x]  Class: MainMenuActivity
+  * [x]  Class: ScannerActivity
   * [ ]  Class: SocialMenuActivity
   * [x]  Class: MapActivity
 
