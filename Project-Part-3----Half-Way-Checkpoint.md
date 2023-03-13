@@ -1,5 +1,8 @@
 ## Code Base of Prototype
 * [x] Initial screen - Create an account
+  * [ ] Button - Continue 
+  * [ ] Show - Enter Name with text box
+  * [ ] 
 * [x] Second screen - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
 
   * [x] 1. Scan QR Code Camera
@@ -24,6 +27,7 @@
       * [ ] Screen - Show best matches
         * [ ] Button - Back
         * [ ] Button - Hamburger
+
       * [ ] Screen - User found
         * [ ] Button - Back
         * [ ] Button - Hamburger
