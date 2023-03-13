@@ -1,9 +1,9 @@
 ## [] Code Base of Prototype
 * [x] Initial screen - Create an account
-* [x] Second screen - Main menu ( 1. Scan QR Code, 2. Social, 3. Map)
-* [] 1. [x] Scan QR Code - Camera is opened [] Success screen [] Scan Failure
-* [] 
-* [] 
+* [x] Second screen - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
+* [] 1. *[x] Scan QR Code Camera - *[] Success screen - [] Scan Failure
+* [] 2. Social
+* [] 3. Map -
 * [] 
 
 ## [] Code Documentation
