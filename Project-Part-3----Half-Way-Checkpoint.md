@@ -28,8 +28,8 @@
 
 ```mermaid
 graph TD;
-    Screen 1 - Create an account ( User name: TEXTBOX, Contact information: TEXT BOX)-->B;
-    Screen 1 - Create an account ( User name: TEXTBOX, Contact information: TEXT BOX)-->C;
+    Screen 1-->B;
+    Screen 1-->C;
     B-->D;
     C-->D;
 ```
