@@ -161,7 +161,7 @@ The table below displays the user stories in descending order of risk level and 
 |:eight_pointed_black_star: | US 08.01.01     | Save score without code                                                            | High       | 8            |
 |:eight_pointed_black_star: | US 07.01.01     | See high scores                                                                    | Medium     | 8            |
 |:white_check_mark: | US 02.01.01     | Implement QR code scanning functionality within the app                            | Medium     | 5            |
-|:eight_pointed_black_star: | US 01.07.01     | Display a list of other players and their profiles                                 | Medium     | 5            |
+|:white_check_mark: | US 01.07.01     | Display a list of other players and their profiles                                 | Medium     | 5            |
 |:white_check_mark: | US 05.01.01     | Design a search interface for players                                              | Low        | 3            |
 |:eight_pointed_black_star: | US 05.02.01     | Design a search interface for nearby QR codes                                      | Low        | 3            |
 |:eight_pointed_black_star: | US 06.01.01     | Design a map interface for displaying geo-location of nearby QR codes              | Low        | 3            |
