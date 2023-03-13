@@ -220,7 +220,7 @@ _Met online Sunday 12 pm - 3 am (13 hrs) to finish part 3 expectations_
 * [x] Noah S
 
 ## Goals
-* [x] Fix code errors
+* [x] FIX code errors
 * [x] Code Documentation
 * [x] Test Cases
 * [x] UML
@@ -228,4 +228,17 @@ _Met online Sunday 12 pm - 3 am (13 hrs) to finish part 3 expectations_
 * [x] UPDATE: User Interface Mockups and Storyboard Sequences
 * [X] UPDATE: Sprint Planning
 * [X] FIX: Merge conflicts
+
+# ◉ Meeting 12: Mon Mar 13
+## Attendance
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
+
+## Goals
+* [x] Tie up loose ends
+* [x] Double-check requirements all met
 
