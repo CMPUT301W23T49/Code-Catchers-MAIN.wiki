@@ -70,8 +70,9 @@ graph TD;
     
 
   * [ ] **Screen 2.2 - Social Menu**
-    * [ ]  Class: 
-    * [ ]  Class: 
+    * [ ]  Class: SocialMenuActivity
+    * [ ]  Class: SearchUsersActivity
+    * [ ]  Class: LeaderboardsActivity
 
     * [ ] Screen 2.2.1 - Browse by Users button
       * [ ]  Class: 
