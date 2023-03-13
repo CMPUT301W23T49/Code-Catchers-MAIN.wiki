@@ -271,6 +271,15 @@ Storyboard pdf: [Storyboard.pdf](https://github.com/CMPUT301W23T49/Code-Catchers
          * Remove QR codes from the account
          * Add a new QR code
 
+    * Noah Silva
+      * Leaderboards
+
+         START:
+         * Integrate firestore to read usernames
+	 * Integrate firestore to read all scores for each user
+	 * Display users and their scores in a listview
+         * Sort listview by scores
+
   ## Mon Mar 6 - Sun Mar 12
      * Josie 
 
@@ -313,6 +322,13 @@ Storyboard pdf: [Storyboard.pdf](https://github.com/CMPUT301W23T49/Code-Catchers
           * View the total number of QR codes
           * Remove QR codes from the account
           * Add a new QR code
+
+    * Noah Silva
+
+       FINALIZING AND MERGING:
+       *Leaderboard activity
+	* Allow user to see a leaderboard that shows all users and their scores, sorted by highest score first
+	* Save geolocation to database after a successful scan, if user opts-in to
 
 # ◉ Tool use
 
