@@ -64,6 +64,10 @@ graph TD;
       * [ ]  Class: ScoreRevealActivity
       * [ ]  Class: Score
 
+    * [ ] Screen 2.1.1a: QR Code Options
+      * [ ]  Class: QROptionsActivity
+      * [ ]  Class: 
+
     * [ ] Screen 2.1.2: Scan Failure
       * [ ]  Class: 
       * [ ]  Class: 
