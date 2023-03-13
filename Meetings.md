@@ -2,7 +2,7 @@
 
 
 
-# Meeting 1: Tue Jan 31 (LAB)
+# ◉ Meeting 1: Tue Jan 31 (LAB)
 
 ## Attendance
 
@@ -23,7 +23,7 @@
 * Make sure to document meeting minutes every meeting from now on
 * Prepare questions for TAs in advance
 
-# Meeting 2: Sun Feb 5
+# ◉ Meeting 2: Sun Feb 5
 
 _Met online Sunday afternoon to do project planning_
 
@@ -39,3 +39,99 @@ _Met online Sunday afternoon to do project planning_
 ## Goals
 * [x] Understand expectations of Project Part 2
 * [x] Create Figma
+
+# ◉ Meeting 3: Tue Feb 5 (LAB)
+
+# ◉ Meeting 4: Tue Feb 14 (LAB)
+## Attendance
+
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
+
+## Goals
+
+# ◉ Meeting 5: Tues Feb 28 (LAB)
+## Attendance
+
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
+
+## Goals
+
+
+# ◉ Meeting 6: Fri Mar 3
+## Attendance
+
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
+
+## Goals
+
+
+# ◉ Meeting 7: Tues Mar 4 (LAB)
+## Attendance
+
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
+
+## Goals
+
+# ◉ Meeting 8: Tues Mar 7 (LAB)
+## Attendance
+
+* [x] Josie
+* [ ] Zhashe (sick-Updated through discord)
+* [x] Mathew
+* [ ] Noah G (sick-Updated through discord)
+* [ ] Kyle (sick-Updated through discord)
+* [ ] Noah S (sick-Updated through discord)
+
+## Goals
+
+# ◉ Meeting 9: Tue Mar 9 (LAB)
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
+
+# ◉ Meeting 10: Fri Mar 3
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
+
+# ◉ Meeting 11: Sat Mar 11
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
+
+# ◉ Meeting 12: Sun Mar 12
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
