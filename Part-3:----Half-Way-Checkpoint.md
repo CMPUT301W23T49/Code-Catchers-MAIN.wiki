@@ -120,7 +120,7 @@ _Runnable intent tests for your model and control classes_
 
   * [x] **Screen 2.1 - Scan QR Code Camera**
     * [x]  Class: ScannerActivity
-    * [x]  Class: QROptionsActivity
+    * [x]  Class: QRoptionsActivity
     * [x]  Class: HexBinaryConverter
     * [x]  Class: Hashgenerator
 
