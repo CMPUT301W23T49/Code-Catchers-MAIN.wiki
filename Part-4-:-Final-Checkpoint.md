@@ -119,7 +119,7 @@ _Test Cases Checklist_
 
 
 # ◉ Product Backlog
-The table below displays the user stories in descending order of risk level and story points, where the risk level is classified as low, medium, or high, and the story points are measured on a scale from 1 to 13 using the Fibonacci sequence, this was determined based on an average of each member's interpretation of the user stories.
+_The following table presents the user stories, arranged in descending order of risk level and story points. The risk levels are categorized as low, medium, or high, while the story points follow the Fibonacci sequence ranging from 1 to 8. These values were determined by averaging the interpretations of each team member interpretation for the respective user stories._
 ## Legend
 | Symbol                     | Meaning                           | 
 |----------------------------|-----------------------------------|
