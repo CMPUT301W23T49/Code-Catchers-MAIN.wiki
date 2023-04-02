@@ -161,133 +161,64 @@ The table below displays the user stories in descending order of risk level and 
 
 # ◉ Sprint Planning and Reviews
 * [x] Record of user stories planned for each intermediate week sprint at its start, including who is to work on them.
-  ## Mon Feb 13 - Sun Feb 19
-    * Josie
-      * Implement google maps API
-
-    * Zhashe
-      * Hamburger fragment
-      * QR options fragment
-      * Monster settings fragment
-
-    * Mathew
-      * Allow the player to search for specific players by username
-
-    * Noah G
-      * See the sum of scores of QR codes that I have scanned.
-
-    * Kyle
-      * Camera stuff
-   
-    * Noah S
-      * Leaderboards
-
-  ## Mon Feb 20 - Sun Feb 26
-    * Reading break - week off
-    ## Mon Feb 27 - Sun Mar 5
-    * Josie 
-       * Map with randomized location symbols
-       
-         START:
-         * Monster generator (visual representation of a QR code)
-         * Monster name generator (QR codes to have a unique human-readable name)
-         * Hash generator and converter to firebase
-      
-    * Zhashe
-       * View monster activity
-       * Save comments to database
-          START:
-         * Remove QR codes from my account.
-         * Implement a device-based authentication system for players.
-
-    * Mathew
-       * Implement the ability to search for players by username in the socials tab
-
-         START:
-         * Allow the player to search for specific players by username
-         * Browse QR codes that other players have scanned.
- 
-    * Noah E
-       * see the sum of scores of QR codes that I have scanned.
-         
-         START:
-         * Display player usernames with high scores
-
-    * Kyle
-      * Camera stuff
-      
-         START:   
-         * Converting Images to a lower resolution
-         * Browse by QR codes
-         * View the total number of QR codes
-         * Remove QR codes from the account
-         * Add a new QR code
-
-    * Noah Silva
-      * Leaderboards
-
-         START:
-         * Integrate firestore to read usernames
-	 * Integrate firestore to read all scores for each user
-	 * Display users and their scores in a listview
-         * Sort listview by scores
 
   ## Mon Mar 6 - Sun Mar 12
-     * Josie 
-
-       FINALIZING AND MERGING:
-       * Map with randomized location symbols
-       * Monster generator (visual representation of a QR code)
-       * Monster name generator (QR codes to have a unique human-readable name)
-       * Hash generator and converter to firebase
+    * Josie 
       
     * Zhashe
 
-       FINALIZING AND MERGING:
-       * Implement a device-based authentication system for players.
-       * Hamburger fragment
-       * Remove QR codes from my account.
-       * QR code settings
-       * Viewable comment section on monsters
-       * Multiple comments saveable and viewable from database
-
-
     * Mathew
-
-       FINALIZING AND MERGING:
-       * Implement the ability to search for players by username in the socials tab
-       * Allow the player to search for specific players by username
-       * Browse QR codes that other players have scanned.
  
     * Noah E
 
-      FINALIZING AND MERGING:
-      * See the sum of scores of QR codes that I have scanned.
-      * Display player usernames with high scores
-
     * Kyle
-
-       FINALIZING AND MERGING:
-       * Camera stuff
-          * Converting Images to a lower resolution
-          * Browse by QR codes
-          * View the total number of QR codes
-          * Remove QR codes from the account
-          * Add a new QR code
 
     * Noah Silva
 
-       FINALIZING AND MERGING:
-       * Leaderboard activity
-	  * Allow user to see a leaderboard that shows all users and their scores, sorted by highest score first
-	  * Save geolocation to database after a successful scan, if user opts-in to
+  ## Mon Mar 13 - Sun Mar 19
+    * Josie 
+      
+    * Zhashe
 
+    * Mathew
+ 
+    * Noah E
+
+    * Kyle
+
+    * Noah Silva
+
+  ## Mon Mar 20 - Sun Mar 26
+     * Josie 
+      
+    * Zhashe
+
+    * Mathew
+ 
+    * Noah E
+
+    * Kyle
+
+    * Noah Silva
+
+  ## Mon Mar 27 - Sun Apr 5
+    * Josie 
+      
+    * Zhashe
+
+    * Mathew
+ 
+    * Noah E
+
+    * Kyle
+
+    * Noah Silva
 
 
 # ◉ Tool use
 
-- Github: Created branches based off application feature
-- Discord: Once a day we would check in, and regularly communicate troubleshooting
-- Google doc: Kept track of tasking and copied to GitHub
-- Figma: Story Board and Mockups UI
-- Lucid chart: UML design
+- Github: Developed application features using separate branches
+- Discord: Conducted daily check-ins and facilitated regular troubleshooting discussions
+- Google doc:  Maintained task tracking and integrated it with GitHub
+- Figma: Designed storyboards and UI mockups
+- Lucid chart: Created UML diagrams
