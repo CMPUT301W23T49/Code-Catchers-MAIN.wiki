@@ -115,8 +115,8 @@ _Test Cases Checklist_
 
 
 # ◉ Object-Oriented Design
-* [x] UML class diagram
-![image](https://user-images.githubusercontent.com/58762789/224839432-8ebd18c7-ce1e-4945-a2fb-c6f450127926.png)
+* [] UML class diagram
+
 
 # ◉ Product Backlog
 The table below displays the user stories in descending order of risk level and story points, where the risk level is classified as low, medium, or high, and the story points are measured on a scale from 1 to 13 using the Fibonacci sequence, this was determined based on an average of each member's interpretation of the user stories.
