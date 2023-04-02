@@ -3,15 +3,14 @@
 _Welcome to the CodeCatchers wiki!_ 
 
 ## ◉ Group Members
-|         Name          |     CCID      |
-| ----------------------| ------------- |
-| Josie Matalski        | jmatalsk      |
-| Zhasheken de Guia     | zhasheke      |
-| Mathew Maki           | mrmaki        |
-| Noah Eglauer          | neglauer      |
-| Kyle Karpyshyn        | kkarpysh      |
-| Noah Silva            | nmsilva       |
-
+|         Name          |     CCID      |   GitHub   |
+| ----------------------| ------------- | ---------- |
+| Josie Matalski        | jmatalsk      | JcatZ13    |
+| Zhasheken de Guia     | zhasheke      | venetiaz   |
+| Mathew Maki           | mrmaki        | mathewmaki | 
+| Noah Eglauer          | neglauer      | nteqlauer  |
+| Kyle Karpyshyn        | kkarpysh      | kkarpysh   |
+| Noah Silva            | nmsilva       | noahsilva  |
 
 
 ## ◉ Meeting Minutes
