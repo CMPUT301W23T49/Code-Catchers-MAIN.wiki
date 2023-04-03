@@ -61,9 +61,10 @@ _The following table presents the user stories, arranged in descending order of 
 |:white_check_mark: | US 01.02.01     | View QR codes added to account                                                     | Low        | 1            |
 
 
-# ◉ User Interface Mockups and Storyboards
-* [] Update these diagrams
-* [] Include Below
+# ◉ Storyboards
+* [x] Include Below
+
+
 
 
 # ◉ Sprint Planning and Reviews
