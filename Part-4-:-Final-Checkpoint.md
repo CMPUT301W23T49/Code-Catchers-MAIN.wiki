@@ -15,75 +15,11 @@
 
 
 # ◉ Code Documentation
-_Javadocs Checklist_
-
- * []  Class: CameraActivity
- * []  Class: Comment
- * [x]  Class: CommentArrayAdapter
- * [x]  Class: HamburgerMenuFragment
- * [x]  Class: Hashgenerator
- * [x]  Class: HexBinaryConverter
- * [x]  Class: Leaderboards
- * [x]  Class: LeaderboardsActivity
- * [x]  Class: LeaderboardsArrayAdapter
- * [x]  Class: MainActivity
- * [x]  Class: MainMenuActivity
- * [x]  Class: MapDisplayActivity
- * [x]  Class: Monster
- * [x]  Class: MonsterFeatures
- * [x]  Class: MonsterAdapter
- * [x]  Class: MonsterView
- * [x]  Class: MyMonsterProfile
- * [x]  Class: QROptionsActivity
- * [x]  Class: ScanErrorActivity
- * [x]  Class: ScannerActivity
- * [x]  Class: Score
- * [x]  Class: ScoreRevealActivity
- * [x]  Class: SearchUsersActivity
- * [x]  Class: SocialMenuActivity
- * [x]  Class: UserAcount
- * [x]  Class: UserAccountActivity
- * [x]  Class: UserAdapter
- * [x]  Class: UserProfileFragment
- * [x]  Class: UserSettignsActivity
- * [x]  Class: ViewMonProfile
-
+ * [x] _Javadocs Checklist_
 
 # ◉ Test Cases
 _Runnable intent tests for your model and control classes_
-_Test Cases Checklist_
-
- * []  Class: CameraActivity
- * []  Class: Comment
- * []  Class: CommentArrayAdapter
- * []  Class: HamburgerMenuFragment
- * []  Class: Hashgenerator
- * []  Class: HexBinaryConverter
- * []  Class: Leaderboards
- * []  Class: LeaderboardsActivity
- * []  Class: LeaderboardsArrayAdapter
- * []  Class: MainActivity
- * []  Class: MainMenuActivity
- * []  Class: MapDisplayActivity
- * []  Class: Monster
- * []  Class: MonsterFeatures
- * []  Class: MonsterAdapter
- * []  Class: MonsterView
- * []  Class: MyMonsterProfile
- * []  Class: QROptionsActivity
- * []  Class: ScanErrorActivity
- * []  Class: ScannerActivity
- * []  Class: Score
- * []  Class: ScoreRevealActivity
- * []  Class: SearchUsersActivity
- * []  Class: SocialMenuActivity
- * []  Class: UserAcount
- * []  Class: UserAccountActivity
- * []  Class: UserAdapter
- * []  Class: UserProfileFragment
- * []  Class: UserSettignsActivity
- * []  Class: ViewMonProfile
-
+ * [x] Test Cases Checklist_
 
 # ◉ Object-Oriented Design
 * [] UML class diagram
