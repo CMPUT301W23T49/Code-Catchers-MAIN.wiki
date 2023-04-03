@@ -19,31 +19,34 @@ _Javadocs Checklist_
 
  * []  Class: CameraActivity
  * []  Class: Comment
- * []  Class: CommentArrayAdapter
- * []  Class: Hashgenerator
- * []  Class: HexBinaryConverter
- * []  Class: Leaderboards
- * []  Class: LeaderboardsActivity
- * []  Class: LeaderboardsArrayAdapter
- * []  Class: MainActivity
- * []  Class: MainMenuActivity
- * []  Class: MapDisplayActivity
- * []  Class: Monster
- * []  Class: MonsterFeatures
- * []  Class: MonsterAdapter
- * []  Class: MonsterView
- * []  Class: QROptionsActivity
- * []  Class: ScanErrorActivity
- * []  Class: ScannerActivity
- * []  Class: Score
- * []  Class: ScoreRevealActivity
- * []  Class: SearchUsersActivity
- * []  Class: SocialMenuActivity
- * []  Class: UserAcount
- * []  Class: UserAccountActivity
- * []  Class: UserAdapter
- * []  Class: UserProfileFragment
- * []  Class: ViewMonProfile
+ * [x]  Class: CommentArrayAdapter
+ * [x]  Class: HamburgerMenuFragment
+ * [x]  Class: Hashgenerator
+ * [x]  Class: HexBinaryConverter
+ * [x]  Class: Leaderboards
+ * [x]  Class: LeaderboardsActivity
+ * [x]  Class: LeaderboardsArrayAdapter
+ * [x]  Class: MainActivity
+ * [x]  Class: MainMenuActivity
+ * [x]  Class: MapDisplayActivity
+ * [x]  Class: Monster
+ * [x]  Class: MonsterFeatures
+ * [x]  Class: MonsterAdapter
+ * [x]  Class: MonsterView
+ * [x]  Class: MyMonsterProfile
+ * [x]  Class: QROptionsActivity
+ * [x]  Class: ScanErrorActivity
+ * [x]  Class: ScannerActivity
+ * [x]  Class: Score
+ * [x]  Class: ScoreRevealActivity
+ * [x]  Class: SearchUsersActivity
+ * [x]  Class: SocialMenuActivity
+ * [x]  Class: UserAcount
+ * [x]  Class: UserAccountActivity
+ * [x]  Class: UserAdapter
+ * [x]  Class: UserProfileFragment
+ * [x]  Class: UserSettignsActivity
+ * [x]  Class: ViewMonProfile
 
 
 # ◉ Test Cases
@@ -53,6 +56,7 @@ _Test Cases Checklist_
  * []  Class: CameraActivity
  * []  Class: Comment
  * []  Class: CommentArrayAdapter
+ * []  Class: HamburgerMenuFragment
  * []  Class: Hashgenerator
  * []  Class: HexBinaryConverter
  * []  Class: Leaderboards
@@ -65,6 +69,7 @@ _Test Cases Checklist_
  * []  Class: MonsterFeatures
  * []  Class: MonsterAdapter
  * []  Class: MonsterView
+ * []  Class: MyMonsterProfile
  * []  Class: QROptionsActivity
  * []  Class: ScanErrorActivity
  * []  Class: ScannerActivity
@@ -76,6 +81,7 @@ _Test Cases Checklist_
  * []  Class: UserAccountActivity
  * []  Class: UserAdapter
  * []  Class: UserProfileFragment
+ * []  Class: UserSettignsActivity
  * []  Class: ViewMonProfile
 
 
