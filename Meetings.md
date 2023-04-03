@@ -229,8 +229,8 @@ _Met online Sunday 12 pm - 3 am (13 hrs) to finish part 3 expectations_
 * [X] UPDATE: Sprint Planning
 * [X] FIX: Merge conflicts
 
-# ◉ Meeting 12: Mon Mar 13
-_Met online Monday 8am - 4pm (8 hrs)_
+# ◉ Meeting 13: Tues Mar 21
+
 ## Attendance
 * [x] Josie
 * [x] Zhashe
@@ -240,6 +240,56 @@ _Met online Monday 8am - 4pm (8 hrs)_
 * [x] Noah S
 
 ## Goals
-* [x] Tie up loose ends
-* [x] Double-check requirements all met
+* [x] Plan what we are going to work on
 
+# ◉ Meeting 14: Tues Mar 28
+## Attendance
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
+
+## Goals
+* [x] Talked about what we were all working on, plan to meet friday.
+
+
+# ◉ Meeting 14: Sat Apr 1
+## Attendance
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
+
+## Goals
+* [x] Finish last couple tasks
+* [x] Fix bugs
+
+# ◉ Meeting 14: Sun Apr 2
+## Attendance
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
+
+## Goals
+* [x] Finish up bugs in code
+* [x] Fix storyboard
+
+# ◉ Meeting 14: Monday, Apr 3
+## Attendance
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
+
+## Goals
+* [x] Finish wiki 
+* [x] Check over entire project
