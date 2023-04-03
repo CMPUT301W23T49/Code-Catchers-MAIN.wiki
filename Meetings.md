@@ -230,7 +230,7 @@ _Met online Sunday 12 pm - 3 am (13 hrs) to finish part 3 expectations_
 * [X] FIX: Merge conflicts
 
 # ◉ Meeting 13: Tues Mar 21
-
+_Regular lab meeting and TA update_
 ## Attendance
 * [x] Josie
 * [x] Zhashe
@@ -243,6 +243,7 @@ _Met online Sunday 12 pm - 3 am (13 hrs) to finish part 3 expectations_
 * [x] Plan what we are going to work on
 
 # ◉ Meeting 14: Tues Mar 28
+_Regular lab meeting and TA update_
 ## Attendance
 * [x] Josie
 * [x] Zhashe
@@ -252,10 +253,24 @@ _Met online Sunday 12 pm - 3 am (13 hrs) to finish part 3 expectations_
 * [x] Noah S
 
 ## Goals
-* [x] Talked about what we were all working on, plan to meet friday.
+* [x] Talked about what we were all working on, plan to meet Friday.
 
+# ◉ Meeting 15: Fri Mar 31
+_Met in evening to finish up project_
+## Attendance
+* [x] Josie
+* [x] Zhashe
+* [x] Mathew
+* [x] Noah G
+* [x] Kyle
+* [x] Noah S
 
-# ◉ Meeting 14: Sat Apr 1
+## Goals
+* [x] Make weekend plan
+* [x] Continue tasks
+
+# ◉ Meeting 16: Sat Apr 1
+_Met all day to finish up project_
 ## Attendance
 * [x] Josie
 * [x] Zhashe
@@ -268,7 +283,8 @@ _Met online Sunday 12 pm - 3 am (13 hrs) to finish part 3 expectations_
 * [x] Finish last couple tasks
 * [x] Fix bugs
 
-# ◉ Meeting 14: Sun Apr 2
+# ◉ Meeting 17: Sun Apr 2
+_Met all day to finish up project_
 ## Attendance
 * [x] Josie
 * [x] Zhashe
@@ -281,7 +297,7 @@ _Met online Sunday 12 pm - 3 am (13 hrs) to finish part 3 expectations_
 * [x] Finish up bugs in code
 * [x] Fix storyboard
 
-# ◉ Meeting 14: Monday, Apr 3
+# ◉ Meeting 18: Monday, Apr 3
 ## Attendance
 * [x] Josie
 * [x] Zhashe
@@ -292,4 +308,4 @@ _Met online Sunday 12 pm - 3 am (13 hrs) to finish part 3 expectations_
 
 ## Goals
 * [x] Finish wiki 
-* [x] Check over entire project
+* [x] Check over the entire project
