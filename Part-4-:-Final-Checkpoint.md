@@ -15,11 +15,11 @@
 
 
 # ◉ Code Documentation
- * [x] _Javadocs Checklist_
+ * [x] Javadocs 
 
 # ◉ Test Cases
 _Runnable intent tests for your model and control classes_
- * [x] Test Cases Checklist_
+ * [x] Test Cases 
 
 # ◉ Object-Oriented Design
 * [] UML class diagram
