@@ -120,7 +120,7 @@ _The following table presents the user stories, arranged in descending order of 
 |:white_check_mark: | US 02.01.01     | Implement QR code scanning functionality within the app                            | Medium     | 5            |
 |:white_check_mark: | US 01.07.01     | Display a list of other players and their profiles                                 | Medium     | 5            |
 |:white_check_mark: | US 05.01.01     | Design a search interface for players                                              | Low        | 3            |
-|:eight_pointed_black_star: | US 05.02.01     | Design a search interface for nearby QR codes                                      | Low        | 3            |
+|:white_check_mark: | US 05.02.01     | Design a search interface for nearby QR codes                                      | Low        | 3            |
 |:white_check_mark: | US 06.01.01     | Design a map interface for displaying geo-location of nearby QR codes              | Low        | 3            |
 |:white_check_mark: | US 02.06.01     | Create a visual representation algorithm that generates a unique image for each QR | Low        | 3            |
 |:white_check_mark: | US 02.05.01     | Create a system to assign human-readable names to                                  | Low        | 3            |
