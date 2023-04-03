@@ -129,56 +129,113 @@ _The following table presents the user stories, arranged in descending order of 
 
   ## Mon Mar 6 - Sun Mar 12
     * Josie  
-      - Work on figuring out how to use monster generator for name and face to be used for score reveal activity
+      - Implement monster generator for names and faces to be used in the score reveal activity
       
     * Zhashe
+      - Implement the comment section feature
 
     * Mathew
+      - Develop the personal user profile feature
  
     * Noah E
+      - Create the map display activity
 
     * Kyle
+      - Develop the camera activity
 
     * Noah Silva
+      - Implement the scoring system
 
-  ## Mon Mar 13 - Sun Mar 19
+  ## Sprint: Mon Mar 13 - Sun Mar 19
     * Josie 
       
     * Zhashe
+      - Comment section
 
     * Mathew
+     - Personal User profile 
  
     * Noah E
+      - Map display activity
 
     * Kyle
+      - Camera activity
 
     * Noah Silva
+      - Scoring
 
-  ## Mon Mar 20 - Sun Mar 26
+
+  ## Sprint: Mon Mar 20 - Sun Mar 26
      * Josie 
+       - Continue implementing monster generator for names and faces to be used in the score reveal activity with kyle
       
     * Zhashe
+      - Continue working on the comment section feature
 
     * Mathew
+     - Work on database-related tasks
+     - Implement user settings feature
  
     * Noah E
+     - Develop the search radius fragment
+     - Build search functionality for QR code integration with Firebase
 
     * Kyle
+       - Continue working on the camera activity, and score reveal activity with Josie
 
     * Noah Silva
+     - Continue working on the scoring system
 
-  ## Mon Mar 27 - Sun Apr 5
+
+  ## Sprint: Mon Mar 27 - Sun Apr 5
     * Josie 
-      
+      - Improve the score reveal activity
+      - Enhance the UI theme
+      - Resolve bugs
+      - Contribute to the project Wiki
+      - Write Javadocs
+      - Develop the storyboard
+      - Create the UML diagram
+
     * Zhashe
+      - Develop the monster profile feature
+      - Continue working on the comment section
+      - Implement delete functionality
+      - Address miscellaneous database tasks
+      - Write Javadocs
+      - Resolve bugs
+      - Create the UML diagram
 
     * Mathew
+      - Address the database-related tasks
+      - Implement user settings
+      - Write Javadocs
+      - Resolve bugs
+      - Create the UML diagram
  
     * Noah E
+      - Develop the search radius fragment
+      - Build search functionality for QR code integration with Firebase
+      - Update the score class to accept hash input (refactor)
+      - Conduct testing for maps and QR code functionality
+      - Write Javadocs
+      - Resolve bugs
+      - Create the UML diagram
 
     * Kyle
+      - Improve the score reveal activity
+      - Complete tests
+      - Write Javadocs
+      - Resolve bugs
+      - Create the UML diagram
 
     * Noah Silva
+      - Address the database tasks
+      - Implement geolocation saving
+      - Write Javadocs
+      - Resolve bugs
+      - Create the UML diagram
+      
 
 
 # ◉ Tool use
@@ -186,5 +243,5 @@ _The following table presents the user stories, arranged in descending order of 
 - Github: Developed application features using separate branches
 - Discord: Conducted daily check-ins and facilitated regular troubleshooting discussions
 - Google doc:  Maintained task tracking and integrated it with GitHub
-- Figma: Designed storyboards and UI mockups
-- Lucid chart: Created UML diagrams
+- Figma: Designed original storyboards and UI mockups
+- Lucid chart: Created UML diagrams and used for creating final storyboards and UI mockups
