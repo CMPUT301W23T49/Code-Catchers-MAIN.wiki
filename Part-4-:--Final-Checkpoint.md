@@ -22,7 +22,10 @@ _Runnable intent tests for your model and control classes_
  * [x] Test Cases 
 
 # ◉ Object-Oriented Design
-* [] UML class diagram
+* [x] UML class diagram
+[
+![image](https://user-images.githubusercontent.com/58762789/229636541-738e62c6-f266-4eb4-b6d6-6f507c9d7e6c.png)
+](url)
 
 
 # ◉ Product Backlog
