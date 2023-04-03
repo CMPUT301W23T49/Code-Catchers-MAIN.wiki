@@ -1,17 +1,17 @@
 # ◉ Code Base of Prototype
-* [x] Screen 1 - Create an account ( User name: TEXTBOX, Contact information: TEXT BOX)
+* [x] Screen 1 - Create an account
 * [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
 
-* [x] **Screen 2.1 - Scan QR Code Camera**
+* [x] **Screen 2.1 - Scan QR Code Camera 
   * [x] Screen - Display Monster catch 
   * [x] Screen 2.1.1a: QR options appear (Toggle geolocation, photo-taking. User can add their comment)
 
-* [x] **Screen 2.2 - Social Menu**
-    * [x] Screen 2.2.1 - Browse by Users
-    * [x] Screen 2.2.2 - Leaderboards
-    * [x] Screen 2.2.3 - My profile
+* [x] **Screen 2.2 - Social Menu - ( 1. Profile, 2. Browse Users, 3. Leaderboards)
+    * [x] Screen 2.2.1 - Profile
+    * [x] Screen 2.2.2 - Browse Users
+    * [x] Screen 2.2.3 - Leaderboards
 
-* [x] **Screen 2.3 Map** 
+* [x] **Screen 2.3 Map**
 
 
 
