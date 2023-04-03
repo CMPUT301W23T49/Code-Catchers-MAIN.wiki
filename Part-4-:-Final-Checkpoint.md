@@ -128,7 +128,8 @@ _The following table presents the user stories, arranged in descending order of 
 * [x] Record of user stories planned for each intermediate week sprint at its start, including who is to work on them.
 
   ## Mon Mar 6 - Sun Mar 12
-    * Josie 
+    * Josie  
+      - Work on figuring out how to use monster generator for name and face to be used for score reveal activity
       
     * Zhashe
 
