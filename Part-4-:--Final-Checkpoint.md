@@ -24,7 +24,7 @@ _Runnable intent tests for your model and control classes_
 # ◉ Object-Oriented Design
 * [x] UML class diagram
 [
-![image](https://user-images.githubusercontent.com/58762789/229636541-738e62c6-f266-4eb4-b6d6-6f507c9d7e6c.png)
+![image](https://user-images.githubusercontent.com/58762789/229637851-7547878e-eb8d-4843-82b4-b828a6802101.png)
 ](url)
 
 
