@@ -2,32 +2,17 @@
 * [x] Screen 1 - Create an account ( User name: TEXTBOX, Contact information: TEXT BOX)
 * [x] Screen 2 - Main menu - ( 1. Scan QR Code, 2. Social, 3. Map )
 
-  * [x] **Screen 2.1 - Scan QR Code Camera**
-     * [x] Screen 2.1.1: Success
-        * [x] Screen - Display Monster catch (Points, picture, name, and tap anywhere to continue)
-        
-           * [x] Screen 2.1.1a: QR options appear
-              * [x] Screen - Toggle geolocation, photo-taking. User can add their comment.
-              * [x] Screen -  Continue to camera (if photo-taking toggled)
+* [x] **Screen 2.1 - Scan QR Code Camera**
+        * [x] Screen - Display Monster catch 
+        * [x] Screen 2.1.1a: QR options appear (Toggle geolocation, photo-taking. User can add their comment)
 
-
-    * [x] Screen 2.1.2: Scan Failure
-      * [x] Screen - Could not scan (Quit to Menu, Retry )
-
-  * [x] **Screen 2.2 - Social Menu**
+* [x] **Screen 2.2 - Social Menu**
     * [x] Screen 2.2.1 - Browse by Users
-        * [x] Screen - Browse by user
-        * [x] Screen - Show best matches
-        * [x] Screen - User found
-        * [x] Screen - Clicked monster, show monster, comments
-     * [x] Screen 2.2.2 - Leaderboards
-     * [x] Screen 2.2.3 - My profile
-       * [x] Screen - User Display
-         * [x] Screen - Settings ( Username: TEXTBOX, Contact Information: TEXT BOX)
-       * [x] Screen - Monster display
+    * [x] Screen 2.2.2 - Leaderboards
+    * [x] Screen 2.2.3 - My profile
 
-  * [x] **Screen 2.3 Map** 
-    * [x] Screen - Opens Map with randomized locations
+* [x] **Screen 2.3 Map** 
+
 
 
 ```mermaid
