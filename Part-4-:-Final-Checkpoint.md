@@ -21,7 +21,7 @@ graph TD;
 
     Screen2-->Screen2.1;
     Screen2.1-->Screen2.1.1;
-    Screen2.1.1-->Screen2.1.1.a-->Screen2.1.1.b-->Screen2.1.1.c;
+    Screen2.1.1-->Screen2.1.1.a
 
 
     Screen2-->Screen2.2;
