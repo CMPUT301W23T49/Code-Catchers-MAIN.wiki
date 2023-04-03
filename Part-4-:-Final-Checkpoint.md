@@ -14,26 +14,6 @@
 * [x] **Screen 2.3 Map**
 
 
-
-```mermaid
-graph TD;
-    Screen1-->Screen2;
-
-    Screen2-->Screen2.1;
-    Screen2.1-->Screen2.1.1;
-    Screen2.1.1-->Screen2.1.1.a
-
-
-    Screen2-->Screen2.2;
-    Screen2.2-->Screen2.2.1.a-->Screen2.2.1.b-->Screen2.2.1.c;
-    Screen2.2-->Screen2.2.2;
-    Screen2.2-->Screen2.2.3;
-    Screen2.2.3-->Screen2.2.3.x;
-    Screen2.2.3-->Screen2.2.3.y;
-
-    Screen2-->Screen2.3;
-```
-
 # ◉ Code Documentation
 _Javadocs Checklist_
 
