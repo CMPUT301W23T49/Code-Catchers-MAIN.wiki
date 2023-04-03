@@ -153,10 +153,10 @@ _The following table presents the user stories, arranged in descending order of 
       - Comment section
 
     * Mathew
-     - Personal User profile 
+      - Personal User profile 
  
     * Noah E
-      - Map display activity
+       - Map display activity
 
     * Kyle
       - Camera activity
@@ -173,18 +173,18 @@ _The following table presents the user stories, arranged in descending order of 
       - Continue working on the comment section feature
 
     * Mathew
-     - Work on database-related tasks
-     - Implement user settings feature
+      - Work on database-related tasks
+      - Implement user settings feature
  
     * Noah E
-     - Develop the search radius fragment
-     - Build search functionality for QR code integration with Firebase
+      - Develop the search radius fragment
+      - Build search functionality for QR code integration with Firebase
 
     * Kyle
        - Continue working on the camera activity, and score reveal activity with Josie
 
     * Noah Silva
-     - Continue working on the scoring system
+      - Continue working on the scoring system
 
 
   ## Sprint: Mon Mar 27 - Sun Apr 5
@@ -235,8 +235,7 @@ _The following table presents the user stories, arranged in descending order of 
       - Write Javadocs
       - Resolve bugs
       - Create the UML diagram
-      
-
+     
 
 # ◉ Tool use
 
