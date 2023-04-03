@@ -64,7 +64,9 @@ _The following table presents the user stories, arranged in descending order of 
 # ◉ Storyboards
 * [x] Include Below
 
-
+[
+![image](https://user-images.githubusercontent.com/58762789/229633519-c2ac897e-746e-4dad-b329-33823b8db65c.png)
+](url)
 
 
 # ◉ Sprint Planning and Reviews
